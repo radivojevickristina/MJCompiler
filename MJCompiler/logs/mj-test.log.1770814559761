@@ -1,0 +1,56 @@
+INFO  13:55:14,766 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:55:14,783 - #2 program
+INFO  13:55:14,783 - #47 Keske
+INFO  13:55:14,783 - #5 const
+INFO  13:55:14,789 - #47 int
+INFO  13:55:14,789 - #47 pi
+INFO  13:55:14,789 - #6 =
+INFO  13:55:14,789 - #45 3
+INFO  13:55:14,789 - #7 ;
+INFO  13:55:14,790 - #3 {
+INFO  13:55:14,791 - #12 void
+INFO  13:55:14,791 - #47 main
+INFO  13:55:14,791 - #13 (
+INFO  13:55:14,791 - #14 )
+INFO  13:55:14,792 - #3 {
+INFO  13:55:14,792 - #4 }
+INFO  13:55:14,792 - #4 }
+INFO  13:55:14,795 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        Constant_Number(
+         3
+        ) [Constant_Number]
+      ) [ConstDecl]
+      ConDeclAnother_e(
+      ) [ConDeclAnother_e]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  13:55:14,795 - =====================================================================
+INFO  13:55:14,795 - Parsiranje uspesno zavrseno!

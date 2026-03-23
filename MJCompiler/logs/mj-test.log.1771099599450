@@ -1,0 +1,116 @@
+INFO  21:04:30,349 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:04:30,371 - #2 program
+INFO  21:04:30,371 - #47 Keske
+INFO  21:04:30,371 - #5 const
+INFO  21:04:30,371 - #47 int
+INFO  21:04:30,371 - #47 ou
+INFO  21:04:30,371 - #6 =
+INFO  21:04:30,371 - #45 3
+INFO  21:04:30,371 - #8 ,
+INFO  21:04:30,372 - #47 pi
+INFO  21:04:30,372 - #6 =
+INFO  21:04:30,372 - #45 5
+INFO  21:04:30,372 - #7 ;
+INFO  21:04:30,372 - #5 const
+INFO  21:04:30,373 - #47 bool
+INFO  21:04:30,373 - #47 f
+INFO  21:04:30,373 - #6 =
+INFO  21:04:30,373 - #46 1
+INFO  21:04:30,373 - #7 ;
+INFO  21:04:30,373 - #47 char
+INFO  21:04:30,373 - #47 x
+INFO  21:04:30,373 - #8 ,
+INFO  21:04:30,373 - #47 y
+INFO  21:04:30,374 - #9 [
+INFO  21:04:30,375 - #10 ]
+INFO  21:04:30,375 - #7 ;
+INFO  21:04:30,375 - #3 {
+INFO  21:04:30,375 - #12 void
+INFO  21:04:30,375 - #47 main
+INFO  21:04:30,375 - #13 (
+INFO  21:04:30,376 - #14 )
+INFO  21:04:30,376 - #3 {
+INFO  21:04:30,376 - #4 }
+INFO  21:04:30,377 - #4 }
+INFO  21:04:30,379 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Const(
+      ConVarEnumList_Const(
+        ConVarEnumList_e(
+        ) [ConVarEnumList_e]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           ou
+            Constant_Number(
+             3
+            ) [Constant_Number]
+          ) [ConstDecl]
+          ConDeclAnother_List(
+            ConDeclAnother_e(
+            ) [ConDeclAnother_e]
+            ConstDecl(
+             pi
+              Constant_Number(
+               5
+              ) [Constant_Number]
+            ) [ConstDecl]
+          ) [ConDeclAnother_List]
+        ) [ConstDeclList]
+      ) [ConVarEnumList_Const]
+      ConstDeclList(
+        Type(
+         bool
+        ) [Type]
+        ConstDecl(
+         f
+          Constant_Bool(
+           1
+          ) [Constant_Bool]
+        ) [ConstDecl]
+        ConDeclAnother_e(
+        ) [ConDeclAnother_e]
+      ) [ConstDeclList]
+    ) [ConVarEnumList_Const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_i(
+       x
+      ) [VarDecl_i]
+      VarDeclAnother_List(
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+        VarDecl_Square(
+         y
+        ) [VarDecl_Square]
+      ) [VarDeclAnother_List]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  21:04:30,379 - =====================================================================
+INFO  21:04:30,382 - =====================================================================
+INFO  21:04:30,383 - Parsiranje uspesno zavrseno!

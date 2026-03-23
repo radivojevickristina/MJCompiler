@@ -1,0 +1,20 @@
+INFO  16:00:12,400 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:00:12,422 - #2 program
+INFO  16:00:12,423 - #47 Keske
+INFO  16:00:12,423 - #3 {
+INFO  16:00:12,423 - #12 void
+INFO  16:00:12,423 - #47 main
+INFO  16:00:12,423 - #13 (
+INFO  16:00:12,423 - #14 )
+INFO  16:00:12,424 - #3 {
+INFO  16:00:12,424 - #47 a
+INFO  16:00:12,424 - #24 ++
+INFO  16:00:12,425 - #7 ;
+INFO  16:00:12,425 - #47 b
+INFO  16:00:12,425 - #6 =
+INFO  16:00:12,425 - #45 3
+INFO  16:00:12,427 - #4 }
+ERROR 16:00:12,427 - 
+Sintaksna greska na liniji 4
+INFO  16:00:12,427 - #4 }
+ERROR 16:00:12,427 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 6

@@ -1,0 +1,72 @@
+INFO  20:40:21,293 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:40:21,315 - #2 program
+INFO  20:40:21,315 - #47 Keske
+INFO  20:40:21,315 - #5 const
+INFO  20:40:21,316 - #47 int
+INFO  20:40:21,316 - #47 ou
+INFO  20:40:21,316 - #6 =
+INFO  20:40:21,316 - #48 a
+INFO  20:40:21,316 - #8 ,
+INFO  20:40:21,317 - #47 pi
+INFO  20:40:21,317 - #6 =
+INFO  20:40:21,317 - #45 5
+INFO  20:40:21,317 - #7 ;
+INFO  20:40:21,317 - #3 {
+INFO  20:40:21,318 - #12 void
+INFO  20:40:21,318 - #47 main
+INFO  20:40:21,318 - #13 (
+INFO  20:40:21,319 - #14 )
+INFO  20:40:21,319 - #3 {
+INFO  20:40:21,319 - #4 }
+INFO  20:40:21,319 - #4 }
+INFO  20:40:21,321 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       ou
+        Constant_Character(
+         a
+        ) [Constant_Character]
+      ) [ConstDecl]
+      ConDeclAnother_List(
+        ConDeclAnother_e(
+        ) [ConDeclAnother_e]
+        ConstDecl(
+         pi
+          Constant_Number(
+           5
+          ) [Constant_Number]
+        ) [ConstDecl]
+      ) [ConDeclAnother_List]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:40:21,322 - =====================================================================
+ERROR 20:40:21,325 - Neadekvatna dodela konstantiou na liniji 3
+INFO  20:40:21,325 - =====================================================================
+ERROR 20:40:21,325 - Parsiranje NIJE uspesno zavrseno!

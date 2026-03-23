@@ -1,0 +1,253 @@
+INFO  15:37:38,403 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test.mj
+INFO  15:37:38,420 - #2 program
+INFO  15:37:38,420 - #47 TestIf
+INFO  15:37:38,420 - #3 {
+INFO  15:37:38,420 - #12 void
+INFO  15:37:38,421 - #47 main
+INFO  15:37:38,421 - #13 (
+INFO  15:37:38,421 - #14 )
+INFO  15:37:38,421 - #47 int
+INFO  15:37:38,421 - #47 a
+INFO  15:37:38,421 - #8 ,
+INFO  15:37:38,422 - #47 b
+INFO  15:37:38,422 - #7 ;
+INFO  15:37:38,422 - #3 {
+INFO  15:37:38,422 - #47 a
+INFO  15:37:38,422 - #6 =
+INFO  15:37:38,422 - #45 5
+INFO  15:37:38,423 - #7 ;
+INFO  15:37:38,423 - #47 b
+INFO  15:37:38,425 - #6 =
+INFO  15:37:38,425 - #45 10
+INFO  15:37:38,425 - #7 ;
+INFO  15:37:38,425 - #15 if
+INFO  15:37:38,425 - #13 (
+INFO  15:37:38,425 - #47 a
+INFO  15:37:38,425 - #29 >
+INFO  15:37:38,425 - #47 b
+INFO  15:37:38,425 - #14 )
+INFO  15:37:38,426 - #3 {
+INFO  15:37:38,426 - #20 print
+INFO  15:37:38,426 - #13 (
+INFO  15:37:38,426 - #45 1
+INFO  15:37:38,426 - #14 )
+INFO  15:37:38,426 - #7 ;
+INFO  15:37:38,426 - #4 }
+INFO  15:37:38,426 - #26 else
+INFO  15:37:38,426 - #3 {
+INFO  15:37:38,426 - #20 print
+INFO  15:37:38,426 - #13 (
+INFO  15:37:38,426 - #45 2
+INFO  15:37:38,426 - #14 )
+INFO  15:37:38,426 - #7 ;
+INFO  15:37:38,426 - #4 }
+INFO  15:37:38,426 - #20 print
+INFO  15:37:38,426 - #13 (
+INFO  15:37:38,426 - #45 3
+INFO  15:37:38,426 - #14 )
+INFO  15:37:38,426 - #7 ;
+INFO  15:37:38,426 - #4 }
+INFO  15:37:38,426 - #4 }
+INFO  15:37:38,427 - Program(
+  ProgramName(
+   TestIf
+  ) [ProgramName]
+  ConVarEnumList_e(
+  ) [ConVarEnumList_e]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_list(
+        VarDeclListTwo_e(
+        ) [VarDeclListTwo_e]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_i(
+           a
+          ) [VarDecl_i]
+          VarDeclAnother_List(
+            VarDeclAnother_e(
+            ) [VarDeclAnother_e]
+            VarDecl_i(
+             b
+            ) [VarDecl_i]
+          ) [VarDeclAnother_List]
+        ) [VarDeclList]
+      ) [VarDeclListTwo_list]
+      StatementList_list(
+        StatementList_list(
+          StatementList_list(
+            StatementList_list(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_Designator(
+                DesignatorOperation_EQ(
+                  Designator_simple(
+                   a
+                  ) [Designator_simple]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Num(
+                           5
+                          ) [Factor_Num]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                ) [DesignatorOperation_EQ]
+              ) [Statement_Designator]
+            ) [StatementList_list]
+            Statement_Designator(
+              DesignatorOperation_EQ(
+                Designator_simple(
+                 b
+                ) [Designator_simple]
+                Assignop(
+                ) [Assignop]
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         10
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+              ) [DesignatorOperation_EQ]
+            ) [Statement_Designator]
+          ) [StatementList_list]
+          Statement_IF(
+            IfStart(
+            ) [IfStart]
+            Condition_c(
+              CondTerm_c(
+                CondFact_rel(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                  Relop_3(
+                  ) [Relop_3]
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           b
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [CondFact_rel]
+              ) [CondTerm_c]
+            ) [Condition_c]
+            Statement_CURLY(
+              StatementList_list(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_PRINT(
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Num(
+                           1
+                          ) [Factor_Num]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                  NumberList_e(
+                  ) [NumberList_e]
+                ) [Statement_PRINT]
+              ) [StatementList_list]
+            ) [Statement_CURLY]
+            StatementElse_else(
+              ElseStart(
+              ) [ElseStart]
+              Statement_CURLY(
+                StatementList_list(
+                  StatementList_e(
+                  ) [StatementList_e]
+                  Statement_PRINT(
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Num(
+                             2
+                            ) [Factor_Num]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                    NumberList_e(
+                    ) [NumberList_e]
+                  ) [Statement_PRINT]
+                ) [StatementList_list]
+              ) [Statement_CURLY]
+            ) [StatementElse_else]
+          ) [Statement_IF]
+        ) [StatementList_list]
+        Statement_PRINT(
+          Expr_term(
+            AddopTermList_term(
+              Term_f(
+                Factor(
+                  Unary_e(
+                  ) [Unary_e]
+                  Factor_Num(
+                   3
+                  ) [Factor_Num]
+                ) [Factor]
+              ) [Term_f]
+            ) [AddopTermList_term]
+          ) [Expr_term]
+          NumberList_e(
+          ) [NumberList_e]
+        ) [Statement_PRINT]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  15:37:38,428 - =====================================================================
+INFO  15:37:38,435 - Korišćena lokalna promenljiva: a na liniji 6
+INFO  15:37:38,436 - Korišćena lokalna promenljiva: b na liniji 7
+INFO  15:37:38,436 - Korišćena lokalna promenljiva: a na liniji 9
+INFO  15:37:38,436 - Korišćena lokalna promenljiva: b na liniji 9
+INFO  15:37:38,436 - =====================================================================
+INFO  15:37:38,438 - Parsiranje uspesno zavrseno!

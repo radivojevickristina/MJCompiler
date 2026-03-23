@@ -1,0 +1,425 @@
+INFO  23:30:52,105 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test.mj
+INFO  23:30:52,123 - #2 program
+INFO  23:30:52,123 - #47 SwitchTest
+INFO  23:30:52,123 - #47 int
+INFO  23:30:52,124 - #47 a
+INFO  23:30:52,124 - #8 ,
+INFO  23:30:52,124 - #47 b
+INFO  23:30:52,124 - #7 ;
+INFO  23:30:52,124 - #3 {
+INFO  23:30:52,125 - #12 void
+INFO  23:30:52,125 - #47 main
+INFO  23:30:52,125 - #13 (
+INFO  23:30:52,125 - #14 )
+INFO  23:30:52,125 - #3 {
+INFO  23:30:52,125 - #47 a
+INFO  23:30:52,126 - #6 =
+INFO  23:30:52,126 - #47 i
+INFO  23:30:52,126 - #27 ==
+INFO  23:30:52,127 - #45 1
+INFO  23:30:52,127 - #44 ?
+INFO  23:30:52,127 - #47 chr
+INFO  23:30:52,127 - #13 (
+INFO  23:30:52,127 - #45 48
+INFO  23:30:52,128 - #33 +
+INFO  23:30:52,128 - #47 i
+INFO  23:30:52,129 - #14 )
+INFO  23:30:52,129 - #38 :
+INFO  23:30:52,130 - #47 i
+INFO  23:30:52,130 - #27 ==
+INFO  23:30:52,130 - #45 2
+INFO  23:30:52,130 - #44 ?
+INFO  23:30:52,130 - #47 chr
+INFO  23:30:52,130 - #13 (
+INFO  23:30:52,130 - #45 48
+INFO  23:30:52,130 - #33 +
+INFO  23:30:52,130 - #47 i
+INFO  23:30:52,130 - #14 )
+INFO  23:30:52,130 - #38 :
+INFO  23:30:52,130 - #47 i
+INFO  23:30:52,130 - #27 ==
+INFO  23:30:52,130 - #45 3
+INFO  23:30:52,130 - #44 ?
+INFO  23:30:52,130 - #47 chr
+INFO  23:30:52,130 - #13 (
+INFO  23:30:52,130 - #45 48
+INFO  23:30:52,130 - #33 +
+INFO  23:30:52,130 - #47 i
+INFO  23:30:52,130 - #14 )
+INFO  23:30:52,130 - #38 :
+INFO  23:30:52,130 - #48 X
+INFO  23:30:52,130 - #7 ;
+INFO  23:30:52,130 - #20 print
+INFO  23:30:52,130 - #13 (
+INFO  23:30:52,132 - #47 a
+INFO  23:30:52,132 - #14 )
+INFO  23:30:52,132 - #7 ;
+INFO  23:30:52,132 - #4 }
+INFO  23:30:52,132 - #4 }
+INFO  23:30:52,133 - Program(
+  ProgramName(
+   SwitchTest
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_i(
+       a
+      ) [VarDecl_i]
+      VarDeclAnother_List(
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+        VarDecl_i(
+         b
+        ) [VarDecl_i]
+      ) [VarDeclAnother_List]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_Designator(
+            DesignatorOperation_EQ(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+              Assignop(
+              ) [Assignop]
+              Expr_q(
+                Condition_c(
+                  CondTerm_c(
+                    CondFact_rel(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Designator(
+                              Designator_simple(
+                               i
+                              ) [Designator_simple]
+                            ) [Factor_Designator]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                      Relop_1(
+                      ) [Relop_1]
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Num(
+                             1
+                            ) [Factor_Num]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [CondFact_rel]
+                  ) [CondTerm_c]
+                ) [Condition_c]
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_FuncCall(
+                          Designator_simple(
+                           chr
+                          ) [Designator_simple]
+                          ActParsList_A(
+                            ActParsListDodatno(
+                            ) [ActParsListDodatno]
+                            ActPars(
+                              Expr_term(
+                                AddopTermList_list(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         48
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                  Addop_1(
+                                  ) [Addop_1]
+                                  Term_f(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      Factor_Designator(
+                                        Designator_simple(
+                                         i
+                                        ) [Designator_simple]
+                                      ) [Factor_Designator]
+                                    ) [Factor]
+                                  ) [Term_f]
+                                ) [AddopTermList_list]
+                              ) [Expr_term]
+                            ) [ActPars]
+                            ActParsAnother_e(
+                            ) [ActParsAnother_e]
+                          ) [ActParsList_A]
+                        ) [Factor_FuncCall]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+                TernarySeparate(
+                ) [TernarySeparate]
+                Expr_q(
+                  Condition_c(
+                    CondTerm_c(
+                      CondFact_rel(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Designator(
+                                Designator_simple(
+                                 i
+                                ) [Designator_simple]
+                              ) [Factor_Designator]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                        Relop_1(
+                        ) [Relop_1]
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Num(
+                               2
+                              ) [Factor_Num]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [CondFact_rel]
+                    ) [CondTerm_c]
+                  ) [Condition_c]
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_FuncCall(
+                            Designator_simple(
+                             chr
+                            ) [Designator_simple]
+                            ActParsList_A(
+                              ActParsListDodatno(
+                              ) [ActParsListDodatno]
+                              ActPars(
+                                Expr_term(
+                                  AddopTermList_list(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_Num(
+                                           48
+                                          ) [Factor_Num]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                    Addop_1(
+                                    ) [Addop_1]
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Designator(
+                                          Designator_simple(
+                                           i
+                                          ) [Designator_simple]
+                                        ) [Factor_Designator]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_list]
+                                ) [Expr_term]
+                              ) [ActPars]
+                              ActParsAnother_e(
+                              ) [ActParsAnother_e]
+                            ) [ActParsList_A]
+                          ) [Factor_FuncCall]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                  TernarySeparate(
+                  ) [TernarySeparate]
+                  Expr_q(
+                    Condition_c(
+                      CondTerm_c(
+                        CondFact_rel(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   i
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                          Relop_1(
+                          ) [Relop_1]
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Num(
+                                 3
+                                ) [Factor_Num]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [CondFact_rel]
+                      ) [CondTerm_c]
+                    ) [Condition_c]
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_FuncCall(
+                              Designator_simple(
+                               chr
+                              ) [Designator_simple]
+                              ActParsList_A(
+                                ActParsListDodatno(
+                                ) [ActParsListDodatno]
+                                ActPars(
+                                  Expr_term(
+                                    AddopTermList_list(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Num(
+                                             48
+                                            ) [Factor_Num]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                      Addop_1(
+                                      ) [Addop_1]
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_Designator(
+                                            Designator_simple(
+                                             i
+                                            ) [Designator_simple]
+                                          ) [Factor_Designator]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_list]
+                                  ) [Expr_term]
+                                ) [ActPars]
+                                ActParsAnother_e(
+                                ) [ActParsAnother_e]
+                              ) [ActParsList_A]
+                            ) [Factor_FuncCall]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                    TernarySeparate(
+                    ) [TernarySeparate]
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Char(
+                             X
+                            ) [Factor_Char]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                  ) [Expr_q]
+                ) [Expr_q]
+              ) [Expr_q]
+            ) [DesignatorOperation_EQ]
+          ) [Statement_Designator]
+        ) [StatementList_list]
+        Statement_PRINT(
+          Expr_term(
+            AddopTermList_term(
+              Term_f(
+                Factor(
+                  Unary_e(
+                  ) [Unary_e]
+                  Factor_Designator(
+                    Designator_simple(
+                     a
+                    ) [Designator_simple]
+                  ) [Factor_Designator]
+                ) [Factor]
+              ) [Term_f]
+            ) [AddopTermList_term]
+          ) [Expr_term]
+          NumberList_e(
+          ) [NumberList_e]
+        ) [Statement_PRINT]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  23:30:52,133 - =====================================================================
+ERROR 23:30:52,140 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,140 - Logicki operandi nisu kompatibilni:  na liniji 7
+ERROR 23:30:52,140 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,140 - Addop operacija na ne int vrednosti na liniji 21
+ERROR 23:30:52,141 - Greska tipova :: Greska prilikom poziva metode: chr na liniji 6
+ERROR 23:30:52,141 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,141 - Logicki operandi nisu kompatibilni:  na liniji 30
+ERROR 23:30:52,141 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,142 - Addop operacija na ne int vrednosti na liniji 44
+ERROR 23:30:52,142 - Greska tipova :: Greska prilikom poziva metode: chr na liniji 6
+ERROR 23:30:52,142 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,142 - Logicki operandi nisu kompatibilni:  na liniji 53
+ERROR 23:30:52,142 - Pristup nedefinisanoj promenljivi: i na liniji 6
+ERROR 23:30:52,142 - Addop operacija na ne int vrednosti na liniji 67
+ERROR 23:30:52,142 - Greska tipova :: Greska prilikom poziva metode: chr na liniji 6
+ERROR 23:30:52,142 - Uslov ternarnog operatora mora biti tipa bool na liniji 53
+ERROR 23:30:52,142 - Uslov ternarnog operatora mora biti tipa bool na liniji 30
+ERROR 23:30:52,142 - Uslov ternarnog operatora mora biti tipa bool na liniji 7
+ERROR 23:30:52,142 - Neadekvatna dodela vrednosti u promeniljivu: a na liniji 6
+INFO  23:30:52,142 - =====================================================================
+ERROR 23:30:52,142 - Parsiranje NIJE uspesno zavrseno!

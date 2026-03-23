@@ -1,0 +1,71 @@
+INFO  20:30:07,173 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:30:07,194 - #2 program
+INFO  20:30:07,194 - #47 Keske
+INFO  20:30:07,194 - #5 const
+INFO  20:30:07,194 - #47 int
+INFO  20:30:07,194 - #47 ou
+INFO  20:30:07,194 - #6 =
+INFO  20:30:07,195 - #45 3
+INFO  20:30:07,195 - #8 ,
+INFO  20:30:07,195 - #47 pi
+INFO  20:30:07,195 - #6 =
+INFO  20:30:07,196 - #45 5
+INFO  20:30:07,196 - #7 ;
+INFO  20:30:07,196 - #3 {
+INFO  20:30:07,196 - #12 void
+INFO  20:30:07,196 - #47 main
+INFO  20:30:07,197 - #13 (
+INFO  20:30:07,197 - #14 )
+INFO  20:30:07,197 - #3 {
+INFO  20:30:07,197 - #4 }
+INFO  20:30:07,199 - #4 }
+INFO  20:30:07,200 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       ou
+        Constant_Number(
+         3
+        ) [Constant_Number]
+      ) [ConstDecl]
+      ConDeclAnother_List(
+        ConDeclAnother_e(
+        ) [ConDeclAnother_e]
+        ConstDecl(
+         pi
+          Constant_Number(
+           5
+          ) [Constant_Number]
+        ) [ConstDecl]
+      ) [ConDeclAnother_List]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:30:07,201 - =====================================================================
+INFO  20:30:07,204 - =====================================================================
+INFO  20:30:07,205 - Parsiranje uspesno zavrseno!

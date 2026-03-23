@@ -1,0 +1,8 @@
+INFO  14:16:36,905 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:16:36,928 - #2 program
+INFO  14:16:36,929 - #47 Test2
+INFO  14:16:36,929 - #3 {
+INFO  14:16:36,929 - #5 const
+ERROR 14:16:36,929 - 
+Sintaksna greska na liniji 2
+ERROR 14:16:36,929 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 2

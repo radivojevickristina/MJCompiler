@@ -1,0 +1,93 @@
+INFO  20:43:41,686 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:43:41,708 - #2 program
+INFO  20:43:41,708 - #47 Keske
+INFO  20:43:41,709 - #5 const
+INFO  20:43:41,709 - #47 int
+INFO  20:43:41,709 - #47 ou
+INFO  20:43:41,709 - #6 =
+INFO  20:43:41,709 - #46 0
+INFO  20:43:41,709 - #8 ,
+INFO  20:43:41,710 - #47 pi
+INFO  20:43:41,711 - #6 =
+INFO  20:43:41,711 - #45 5
+INFO  20:43:41,711 - #7 ;
+INFO  20:43:41,711 - #5 const
+INFO  20:43:41,711 - #47 bool
+INFO  20:43:41,711 - #47 f
+INFO  20:43:41,711 - #6 =
+INFO  20:43:41,711 - #46 0
+INFO  20:43:41,711 - #7 ;
+INFO  20:43:41,711 - #3 {
+INFO  20:43:41,711 - #12 void
+INFO  20:43:41,712 - #47 main
+INFO  20:43:41,712 - #13 (
+INFO  20:43:41,712 - #14 )
+INFO  20:43:41,713 - #3 {
+INFO  20:43:41,713 - #4 }
+INFO  20:43:41,713 - #4 }
+INFO  20:43:41,715 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_Const(
+      ConVarEnumList_e(
+      ) [ConVarEnumList_e]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         ou
+          Constant_Bool(
+           0
+          ) [Constant_Bool]
+        ) [ConstDecl]
+        ConDeclAnother_List(
+          ConDeclAnother_e(
+          ) [ConDeclAnother_e]
+          ConstDecl(
+           pi
+            Constant_Number(
+             5
+            ) [Constant_Number]
+          ) [ConstDecl]
+        ) [ConDeclAnother_List]
+      ) [ConstDeclList]
+    ) [ConVarEnumList_Const]
+    ConstDeclList(
+      Type(
+       bool
+      ) [Type]
+      ConstDecl(
+       f
+        Constant_Bool(
+         0
+        ) [Constant_Bool]
+      ) [ConstDecl]
+      ConDeclAnother_e(
+      ) [ConDeclAnother_e]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:43:41,715 - =====================================================================
+ERROR 20:43:41,719 - Neadekvatna dodela konstanti: ou na liniji 3
+INFO  20:43:41,719 - =====================================================================
+ERROR 20:43:41,719 - Parsiranje NIJE uspesno zavrseno!

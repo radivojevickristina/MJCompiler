@@ -1,0 +1,315 @@
+INFO  13:23:39,197 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:23:39,217 - #2 program
+INFO  13:23:39,217 - #47 Keske
+INFO  13:23:39,217 - #5 const
+INFO  13:23:39,219 - #47 int
+INFO  13:23:39,219 - #47 ou
+INFO  13:23:39,219 - #6 =
+INFO  13:23:39,220 - #45 3
+INFO  13:23:39,220 - #8 ,
+INFO  13:23:39,220 - #47 pi
+INFO  13:23:39,221 - #6 =
+INFO  13:23:39,221 - #45 5
+INFO  13:23:39,221 - #7 ;
+INFO  13:23:39,221 - #5 const
+INFO  13:23:39,221 - #47 bool
+INFO  13:23:39,221 - #47 f
+INFO  13:23:39,221 - #6 =
+INFO  13:23:39,221 - #46 1
+INFO  13:23:39,221 - #7 ;
+INFO  13:23:39,222 - #47 char
+INFO  13:23:39,222 - #47 x
+INFO  13:23:39,222 - #8 ,
+INFO  13:23:39,222 - #47 y
+INFO  13:23:39,226 - #9 [
+INFO  13:23:39,226 - #10 ]
+INFO  13:23:39,226 - #7 ;
+INFO  13:23:39,226 - #47 int
+INFO  13:23:39,227 - #47 c
+INFO  13:23:39,227 - #9 [
+INFO  13:23:39,227 - #10 ]
+INFO  13:23:39,227 - #7 ;
+INFO  13:23:39,227 - #11 enum
+INFO  13:23:39,227 - #47 kika
+INFO  13:23:39,227 - #3 {
+INFO  13:23:39,227 - #47 mika
+INFO  13:23:39,227 - #8 ,
+INFO  13:23:39,227 - #47 zika
+INFO  13:23:39,228 - #6 =
+INFO  13:23:39,228 - #45 2
+INFO  13:23:39,228 - #4 }
+INFO  13:23:39,228 - #3 {
+INFO  13:23:39,228 - #12 void
+INFO  13:23:39,228 - #47 main
+INFO  13:23:39,228 - #13 (
+INFO  13:23:39,228 - #14 )
+INFO  13:23:39,229 - #47 int
+INFO  13:23:39,229 - #47 x
+INFO  13:23:39,229 - #7 ;
+INFO  13:23:39,229 - #47 char
+INFO  13:23:39,229 - #47 c
+INFO  13:23:39,229 - #9 [
+INFO  13:23:39,229 - #10 ]
+INFO  13:23:39,229 - #7 ;
+INFO  13:23:39,230 - #3 {
+INFO  13:23:39,230 - #20 print
+INFO  13:23:39,230 - #13 (
+INFO  13:23:39,230 - #47 Keske
+INFO  13:23:39,230 - #14 )
+INFO  13:23:39,231 - #7 ;
+INFO  13:23:39,231 - #4 }
+INFO  13:23:39,231 - #47 bool
+INFO  13:23:39,232 - #47 kikica
+INFO  13:23:39,232 - #13 (
+INFO  13:23:39,232 - #47 int
+INFO  13:23:39,232 - #47 fp1
+INFO  13:23:39,232 - #8 ,
+INFO  13:23:39,233 - #47 char
+INFO  13:23:39,233 - #47 fp2
+INFO  13:23:39,233 - #9 [
+INFO  13:23:39,233 - #10 ]
+INFO  13:23:39,233 - #8 ,
+INFO  13:23:39,234 - #47 bool
+INFO  13:23:39,234 - #47 k
+INFO  13:23:39,234 - #14 )
+INFO  13:23:39,234 - #47 int
+INFO  13:23:39,234 - #47 x
+INFO  13:23:39,234 - #7 ;
+INFO  13:23:39,234 - #47 char
+INFO  13:23:39,234 - #47 c
+INFO  13:23:39,234 - #9 [
+INFO  13:23:39,234 - #10 ]
+INFO  13:23:39,234 - #7 ;
+INFO  13:23:39,234 - #3 {
+INFO  13:23:39,234 - #4 }
+INFO  13:23:39,234 - #4 }
+INFO  13:23:39,238 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Enum(
+    ConVarEnumList_Var(
+      ConVarEnumList_Var(
+        ConVarEnumList_Const(
+          ConVarEnumList_Const(
+            ConVarEnumList_e(
+            ) [ConVarEnumList_e]
+            ConstDeclList(
+              Type(
+               int
+              ) [Type]
+              ConstDecl(
+               ou
+                Constant_Number(
+                 3
+                ) [Constant_Number]
+              ) [ConstDecl]
+              ConDeclAnother_List(
+                ConDeclAnother_e(
+                ) [ConDeclAnother_e]
+                ConstDecl(
+                 pi
+                  Constant_Number(
+                   5
+                  ) [Constant_Number]
+                ) [ConstDecl]
+              ) [ConDeclAnother_List]
+            ) [ConstDeclList]
+          ) [ConVarEnumList_Const]
+          ConstDeclList(
+            Type(
+             bool
+            ) [Type]
+            ConstDecl(
+             f
+              Constant_Bool(
+               1
+              ) [Constant_Bool]
+            ) [ConstDecl]
+            ConDeclAnother_e(
+            ) [ConDeclAnother_e]
+          ) [ConstDeclList]
+        ) [ConVarEnumList_Const]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_i(
+           x
+          ) [VarDecl_i]
+          VarDeclAnother_List(
+            VarDeclAnother_e(
+            ) [VarDeclAnother_e]
+            VarDecl_Square(
+             y
+            ) [VarDecl_Square]
+          ) [VarDeclAnother_List]
+        ) [VarDeclList]
+      ) [ConVarEnumList_Var]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_Square(
+         c
+        ) [VarDecl_Square]
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    EnumDecl(
+      EnumName(
+       kika
+      ) [EnumName]
+      ConstIdentAnother_List(
+        ConstIdentAnother_e(
+          ConstIdent_i(
+           mika
+          ) [ConstIdent_i]
+        ) [ConstIdentAnother_e]
+        ConstIdent_equal(
+         zika
+         2
+        ) [ConstIdent_equal]
+      ) [ConstIdentAnother_List]
+    ) [EnumDecl]
+  ) [ConVarEnumList_Enum]
+  MethodDeclList_list(
+    MethodDeclList_list(
+      MethodDeclList_e(
+      ) [MethodDeclList_e]
+      MethodDecl(
+        TypeVoid_Void(
+         main
+        ) [TypeVoid_Void]
+        FormList_e(
+        ) [FormList_e]
+        VarDeclListTwo_list(
+          VarDeclListTwo_list(
+            VarDeclListTwo_e(
+            ) [VarDeclListTwo_e]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_i(
+               x
+              ) [VarDecl_i]
+              VarDeclAnother_e(
+              ) [VarDeclAnother_e]
+            ) [VarDeclList]
+          ) [VarDeclListTwo_list]
+          VarDeclList(
+            Type(
+             char
+            ) [Type]
+            VarDecl_Square(
+             c
+            ) [VarDecl_Square]
+            VarDeclAnother_e(
+            ) [VarDeclAnother_e]
+          ) [VarDeclList]
+        ) [VarDeclListTwo_list]
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_PRINT(
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Designator(
+                      Designator_var(
+                       Keske
+                        DesignatorMore_e(
+                        ) [DesignatorMore_e]
+                      ) [Designator_var]
+                    ) [Factor_Designator]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+            NumberList_e(
+            ) [NumberList_e]
+          ) [Statement_PRINT]
+        ) [StatementList_list]
+      ) [MethodDecl]
+    ) [MethodDeclList_list]
+    MethodDecl(
+      TypeVoid_Type(
+        Type(
+         bool
+        ) [Type]
+       kikica
+      ) [TypeVoid_Type]
+      FormList_pars(
+        FormPars_list(
+          TypeIdentSquare(
+            Type(
+             int
+            ) [Type]
+           fp1
+            Square_e(
+            ) [Square_e]
+          ) [TypeIdentSquare]
+        ) [FormPars_list]
+        FormParsAnother_coma(
+          FormParsAnother_coma(
+            FormParsAnother_e(
+            ) [FormParsAnother_e]
+            TypeIdentSquare(
+              Type(
+               char
+              ) [Type]
+             fp2
+              Square_s(
+              ) [Square_s]
+            ) [TypeIdentSquare]
+          ) [FormParsAnother_coma]
+          TypeIdentSquare(
+            Type(
+             bool
+            ) [Type]
+           k
+            Square_e(
+            ) [Square_e]
+          ) [TypeIdentSquare]
+        ) [FormParsAnother_coma]
+      ) [FormList_pars]
+      VarDeclListTwo_list(
+        VarDeclListTwo_list(
+          VarDeclListTwo_e(
+          ) [VarDeclListTwo_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_i(
+             x
+            ) [VarDecl_i]
+            VarDeclAnother_e(
+            ) [VarDeclAnother_e]
+          ) [VarDeclList]
+        ) [VarDeclListTwo_list]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_Square(
+           c
+          ) [VarDecl_Square]
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+        ) [VarDeclList]
+      ) [VarDeclListTwo_list]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  13:23:39,239 - =====================================================================
+ERROR 13:23:39,242 - Neadekvatna promenljivaKeske na liniji 17
+INFO  13:23:39,242 - =====================================================================
+ERROR 13:23:39,242 - Parsiranje NIJE uspesno zavrseno!

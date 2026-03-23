@@ -1,0 +1,41 @@
+INFO  15:47:18,927 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:47:18,949 - #2 program
+INFO  15:47:18,949 - #47 TestProjekta
+INFO  15:47:18,949 - #11 enum
+INFO  15:47:18,950 - #47 Boja
+INFO  15:47:18,950 - #3 {
+INFO  15:47:18,950 - #47 CRVENA
+INFO  15:47:18,950 - #8 ,
+INFO  15:47:18,952 - #47 PLAVA
+INFO  15:47:18,952 - #8 ,
+INFO  15:47:18,952 - #47 ZELENA
+INFO  15:47:18,952 - #6 =
+INFO  15:47:18,952 - #45 5
+INFO  15:47:18,952 - #8 ,
+INFO  15:47:18,952 - #47 ZUTA
+INFO  15:47:18,952 - #4 }
+INFO  15:47:18,952 - #5 const
+INFO  15:47:18,952 - #47 int
+INFO  15:47:18,952 - #47 nula
+INFO  15:47:18,953 - #6 =
+INFO  15:47:18,953 - #45 0
+INFO  15:47:18,953 - #7 ;
+INFO  15:47:18,954 - #5 const
+INFO  15:47:18,954 - #47 bool
+INFO  15:47:18,954 - #47 tacno
+INFO  15:47:18,954 - #6 =
+INFO  15:47:18,954 - #46 1
+INFO  15:47:18,954 - #7 ;
+INFO  15:47:18,955 - #47 int
+INFO  15:47:18,955 - #47 niz
+INFO  15:47:18,955 - #9 [
+INFO  15:47:18,955 - #10 ]
+INFO  15:47:18,955 - #7 ;
+INFO  15:47:18,955 - #47 int
+INFO  15:47:18,955 - #47 matrica
+INFO  15:47:18,955 - #9 [
+INFO  15:47:18,955 - #10 ]
+INFO  15:47:18,956 - #9 [
+ERROR 15:47:18,956 - 
+Sintaksna greska na liniji 10
+ERROR 15:47:18,956 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 10

@@ -1,0 +1,60 @@
+INFO  20:21:11,976 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:21:11,996 - #2 program
+INFO  20:21:11,996 - #47 Keske
+INFO  20:21:11,996 - #5 const
+INFO  20:21:11,997 - #47 Keske
+INFO  20:21:11,997 - #47 ou
+INFO  20:21:11,997 - #6 =
+INFO  20:21:11,997 - #45 3
+INFO  20:21:11,997 - #7 ;
+INFO  20:21:11,998 - #3 {
+INFO  20:21:11,998 - #12 void
+INFO  20:21:11,999 - #47 main
+INFO  20:21:11,999 - #13 (
+INFO  20:21:11,999 - #14 )
+INFO  20:21:11,999 - #3 {
+INFO  20:21:12,000 - #4 }
+INFO  20:21:12,000 - #4 }
+INFO  20:21:12,002 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    ConstDeclList(
+      Type(
+       Keske
+      ) [Type]
+      ConstDecl(
+       ou
+        Constant_Number(
+         3
+        ) [Constant_Number]
+      ) [ConstDecl]
+      ConDeclAnother_e(
+      ) [ConDeclAnother_e]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:21:12,003 - =====================================================================
+ERROR 20:21:12,006 - Neadekvatan tip podatka: Keske na liniji 3
+INFO  20:21:12,006 - =====================================================================
+ERROR 20:21:12,006 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,158 @@
+INFO  11:44:59,840 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:44:59,860 - #2 program
+INFO  11:44:59,860 - #47 Keske
+INFO  11:44:59,860 - #5 const
+INFO  11:44:59,860 - #47 int
+INFO  11:44:59,860 - #47 ou
+INFO  11:44:59,860 - #6 =
+INFO  11:44:59,860 - #45 3
+INFO  11:44:59,861 - #8 ,
+INFO  11:44:59,861 - #47 pi
+INFO  11:44:59,861 - #6 =
+INFO  11:44:59,861 - #45 5
+INFO  11:44:59,861 - #7 ;
+INFO  11:44:59,861 - #5 const
+INFO  11:44:59,863 - #47 bool
+INFO  11:44:59,863 - #47 f
+INFO  11:44:59,863 - #6 =
+INFO  11:44:59,863 - #46 1
+INFO  11:44:59,863 - #7 ;
+INFO  11:44:59,863 - #47 char
+INFO  11:44:59,863 - #47 x
+INFO  11:44:59,863 - #8 ,
+INFO  11:44:59,863 - #47 y
+INFO  11:44:59,870 - #9 [
+INFO  11:44:59,870 - #10 ]
+INFO  11:44:59,870 - #7 ;
+INFO  11:44:59,870 - #47 int
+INFO  11:44:59,870 - #47 c
+INFO  11:44:59,870 - #9 [
+INFO  11:44:59,870 - #10 ]
+INFO  11:44:59,870 - #7 ;
+INFO  11:44:59,870 - #11 enum
+INFO  11:44:59,870 - #47 kika
+INFO  11:44:59,870 - #3 {
+INFO  11:44:59,871 - #47 mika
+INFO  11:44:59,871 - #6 =
+INFO  11:44:59,871 - #45 2
+INFO  11:44:59,871 - #8 ,
+INFO  11:44:59,871 - #47 zika
+INFO  11:44:59,871 - #4 }
+INFO  11:44:59,871 - #3 {
+INFO  11:44:59,871 - #12 void
+INFO  11:44:59,872 - #47 main
+INFO  11:44:59,872 - #13 (
+INFO  11:44:59,872 - #14 )
+INFO  11:44:59,872 - #3 {
+INFO  11:44:59,872 - #4 }
+INFO  11:44:59,872 - #4 }
+INFO  11:44:59,875 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Enum(
+    ConVarEnumList_Var(
+      ConVarEnumList_Var(
+        ConVarEnumList_Const(
+          ConVarEnumList_Const(
+            ConVarEnumList_e(
+            ) [ConVarEnumList_e]
+            ConstDeclList(
+              Type(
+               int
+              ) [Type]
+              ConstDecl(
+               ou
+                Constant_Number(
+                 3
+                ) [Constant_Number]
+              ) [ConstDecl]
+              ConDeclAnother_List(
+                ConDeclAnother_e(
+                ) [ConDeclAnother_e]
+                ConstDecl(
+                 pi
+                  Constant_Number(
+                   5
+                  ) [Constant_Number]
+                ) [ConstDecl]
+              ) [ConDeclAnother_List]
+            ) [ConstDeclList]
+          ) [ConVarEnumList_Const]
+          ConstDeclList(
+            Type(
+             bool
+            ) [Type]
+            ConstDecl(
+             f
+              Constant_Bool(
+               1
+              ) [Constant_Bool]
+            ) [ConstDecl]
+            ConDeclAnother_e(
+            ) [ConDeclAnother_e]
+          ) [ConstDeclList]
+        ) [ConVarEnumList_Const]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_i(
+           x
+          ) [VarDecl_i]
+          VarDeclAnother_List(
+            VarDeclAnother_e(
+            ) [VarDeclAnother_e]
+            VarDecl_Square(
+             y
+            ) [VarDecl_Square]
+          ) [VarDeclAnother_List]
+        ) [VarDeclList]
+      ) [ConVarEnumList_Var]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_Square(
+         c
+        ) [VarDecl_Square]
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    EnumDecl(
+      EnumName(
+       kika
+      ) [EnumName]
+      ConstIdentAnother_List(
+        ConstIdentAnother_e(
+          ConstIdent_equal(
+           mika
+           2
+          ) [ConstIdent_equal]
+        ) [ConstIdentAnother_e]
+        ConstIdent_i(
+         zika
+        ) [ConstIdent_i]
+      ) [ConstIdentAnother_List]
+    ) [EnumDecl]
+  ) [ConVarEnumList_Enum]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  11:44:59,876 - =====================================================================
+INFO  11:44:59,880 - =====================================================================
+INFO  11:44:59,880 - Parsiranje uspesno zavrseno!

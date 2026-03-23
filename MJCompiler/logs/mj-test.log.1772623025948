@@ -1,0 +1,66 @@
+INFO  12:16:56,757 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test.mj
+INFO  12:16:56,781 - #2 program
+INFO  12:16:56,781 - #47 TestControl
+INFO  12:16:56,781 - #47 int
+INFO  12:16:56,782 - #47 a
+INFO  12:16:56,782 - #7 ;
+INFO  12:16:56,782 - #47 bool
+INFO  12:16:56,782 - #47 b
+INFO  12:16:56,782 - #7 ;
+INFO  12:16:56,782 - #3 {
+INFO  12:16:56,782 - #12 void
+INFO  12:16:56,783 - #47 main
+INFO  12:16:56,783 - #13 (
+INFO  12:16:56,783 - #14 )
+INFO  12:16:56,783 - #3 {
+INFO  12:16:56,785 - #22 for
+INFO  12:16:56,785 - #13 (
+INFO  12:16:56,785 - #47 a
+INFO  12:16:56,785 - #6 =
+INFO  12:16:56,785 - #45 0
+INFO  12:16:56,786 - #7 ;
+INFO  12:16:56,787 - #47 b
+INFO  12:16:56,787 - #7 ;
+INFO  12:16:56,788 - #47 a
+INFO  12:16:56,788 - #24 ++
+INFO  12:16:56,788 - #14 )
+INFO  12:16:56,788 - #3 {
+INFO  12:16:56,788 - #15 if
+INFO  12:16:56,788 - #13 (
+INFO  12:16:56,788 - #47 a
+INFO  12:16:56,788 - #29 >
+INFO  12:16:56,788 - #45 5
+INFO  12:16:56,788 - #14 )
+INFO  12:16:56,789 - #16 break
+INFO  12:16:56,789 - #7 ;
+INFO  12:16:56,789 - #4 }
+INFO  12:16:56,789 - #21 switch
+INFO  12:16:56,790 - #13 (
+INFO  12:16:56,790 - #47 a
+INFO  12:16:56,790 - #14 )
+INFO  12:16:56,790 - #3 {
+INFO  12:16:56,790 - #23 case
+INFO  12:16:56,790 - #45 1
+INFO  12:16:56,790 - #38 :
+INFO  12:16:56,790 - #47 a
+INFO  12:16:56,790 - #6 =
+INFO  12:16:56,790 - #45 1
+INFO  12:16:56,790 - #7 ;
+INFO  12:16:56,790 - #16 break
+INFO  12:16:56,791 - #7 ;
+INFO  12:16:56,791 - #23 case
+INFO  12:16:56,791 - #48 a
+ERROR 12:16:56,791 - 
+Sintaksna greska na liniji 14
+INFO  12:16:56,791 - #38 :
+INFO  12:16:56,791 - #47 a
+INFO  12:16:56,791 - #6 =
+INFO  12:16:56,791 - #45 3
+INFO  12:16:56,791 - #7 ;
+INFO  12:16:56,792 - #4 }
+INFO  12:16:56,792 - #4 }
+INFO  12:16:56,792 - #4 }
+ERROR 12:16:56,794 - Oporavak od greske u DS. Linija: 16
+ERROR 12:16:56,794 - 
+Sintaksna greska na liniji 19
+ERROR 12:16:56,794 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 19

@@ -1,0 +1,2920 @@
+INFO  23:18:21,361 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test302.mj
+INFO  23:18:21,378 - #2 program
+INFO  23:18:21,379 - #47 test302
+INFO  23:18:21,379 - #5 const
+INFO  23:18:21,379 - #47 int
+INFO  23:18:21,379 - #47 jedan
+INFO  23:18:21,379 - #6 =
+INFO  23:18:21,379 - #45 1
+INFO  23:18:21,379 - #7 ;
+INFO  23:18:21,380 - #47 int
+INFO  23:18:21,380 - #47 i
+INFO  23:18:21,380 - #7 ;
+INFO  23:18:21,380 - #47 bool
+INFO  23:18:21,381 - #47 ibool
+INFO  23:18:21,381 - #7 ;
+INFO  23:18:21,381 - #47 int
+INFO  23:18:21,381 - #47 niz
+INFO  23:18:21,381 - #9 [
+INFO  23:18:21,381 - #10 ]
+INFO  23:18:21,381 - #7 ;
+INFO  23:18:21,381 - #3 {
+INFO  23:18:21,381 - #47 int
+INFO  23:18:21,381 - #47 sum
+INFO  23:18:21,382 - #13 (
+INFO  23:18:21,382 - #47 int
+INFO  23:18:21,382 - #47 z
+INFO  23:18:21,382 - #8 ,
+INFO  23:18:21,383 - #47 int
+INFO  23:18:21,383 - #47 d
+INFO  23:18:21,383 - #14 )
+INFO  23:18:21,383 - #3 {
+INFO  23:18:21,383 - #18 return
+INFO  23:18:21,383 - #47 z
+INFO  23:18:21,384 - #33 +
+INFO  23:18:21,384 - #47 d
+INFO  23:18:21,384 - #7 ;
+INFO  23:18:21,385 - #4 }
+INFO  23:18:21,385 - #47 int
+INFO  23:18:21,385 - #47 inkrement
+INFO  23:18:21,385 - #13 (
+INFO  23:18:21,385 - #47 int
+INFO  23:18:21,385 - #47 a
+INFO  23:18:21,385 - #8 ,
+INFO  23:18:21,385 - #47 int
+INFO  23:18:21,385 - #47 inc
+INFO  23:18:21,385 - #14 )
+INFO  23:18:21,385 - #47 int
+INFO  23:18:21,385 - #47 pom
+INFO  23:18:21,385 - #7 ;
+INFO  23:18:21,385 - #3 {
+INFO  23:18:21,385 - #15 if
+INFO  23:18:21,385 - #13 (
+INFO  23:18:21,386 - #47 inc
+INFO  23:18:21,386 - #27 ==
+INFO  23:18:21,386 - #47 jedan
+INFO  23:18:21,386 - #14 )
+INFO  23:18:21,386 - #47 pom
+INFO  23:18:21,386 - #6 =
+INFO  23:18:21,386 - #45 1
+INFO  23:18:21,388 - #7 ;
+INFO  23:18:21,388 - #26 else
+INFO  23:18:21,388 - #15 if
+INFO  23:18:21,388 - #13 (
+INFO  23:18:21,388 - #47 inc
+INFO  23:18:21,388 - #27 ==
+INFO  23:18:21,388 - #45 2
+INFO  23:18:21,388 - #14 )
+INFO  23:18:21,388 - #47 pom
+INFO  23:18:21,388 - #6 =
+INFO  23:18:21,389 - #47 a
+INFO  23:18:21,389 - #7 ;
+INFO  23:18:21,389 - #18 return
+INFO  23:18:21,390 - #47 sum
+INFO  23:18:21,390 - #13 (
+INFO  23:18:21,390 - #47 a
+INFO  23:18:21,390 - #8 ,
+INFO  23:18:21,390 - #47 pom
+INFO  23:18:21,390 - #14 )
+INFO  23:18:21,391 - #7 ;
+INFO  23:18:21,391 - #4 }
+INFO  23:18:21,391 - #47 bool
+INFO  23:18:21,391 - #47 verify
+INFO  23:18:21,391 - #13 (
+INFO  23:18:21,391 - #14 )
+INFO  23:18:21,391 - #3 {
+INFO  23:18:21,391 - #20 print
+INFO  23:18:21,391 - #13 (
+INFO  23:18:21,391 - #48 v
+INFO  23:18:21,391 - #14 )
+INFO  23:18:21,391 - #7 ;
+INFO  23:18:21,391 - #18 return
+INFO  23:18:21,391 - #46 0
+INFO  23:18:21,391 - #7 ;
+INFO  23:18:21,391 - #4 }
+INFO  23:18:21,392 - #12 void
+INFO  23:18:21,392 - #47 main
+INFO  23:18:21,392 - #13 (
+INFO  23:18:21,392 - #14 )
+INFO  23:18:21,392 - #3 {
+INFO  23:18:21,392 - #15 if
+INFO  23:18:21,392 - #13 (
+INFO  23:18:21,392 - #45 1
+INFO  23:18:21,392 - #28 !=
+INFO  23:18:21,392 - #45 1
+INFO  23:18:21,392 - #14 )
+INFO  23:18:21,392 - #20 print
+INFO  23:18:21,392 - #13 (
+INFO  23:18:21,392 - #34 -
+INFO  23:18:21,392 - #45 6
+INFO  23:18:21,393 - #14 )
+INFO  23:18:21,393 - #7 ;
+INFO  23:18:21,393 - #26 else
+INFO  23:18:21,393 - #20 print
+INFO  23:18:21,393 - #13 (
+INFO  23:18:21,393 - #45 0
+INFO  23:18:21,393 - #14 )
+INFO  23:18:21,393 - #7 ;
+INFO  23:18:21,393 - #47 ibool
+INFO  23:18:21,393 - #6 =
+INFO  23:18:21,393 - #46 0
+INFO  23:18:21,393 - #7 ;
+INFO  23:18:21,393 - #47 i
+INFO  23:18:21,393 - #6 =
+INFO  23:18:21,393 - #45 0
+INFO  23:18:21,393 - #7 ;
+INFO  23:18:21,393 - #22 for
+INFO  23:18:21,394 - #13 (
+INFO  23:18:21,394 - #47 i
+INFO  23:18:21,394 - #6 =
+INFO  23:18:21,394 - #45 0
+INFO  23:18:21,394 - #7 ;
+INFO  23:18:21,394 - #47 i
+INFO  23:18:21,394 - #30 <
+INFO  23:18:21,394 - #45 5
+INFO  23:18:21,395 - #7 ;
+INFO  23:18:21,395 - #47 i
+INFO  23:18:21,395 - #24 ++
+INFO  23:18:21,395 - #14 )
+INFO  23:18:21,395 - #3 {
+INFO  23:18:21,395 - #15 if
+INFO  23:18:21,395 - #13 (
+INFO  23:18:21,395 - #47 i
+INFO  23:18:21,395 - #27 ==
+INFO  23:18:21,395 - #45 2
+INFO  23:18:21,395 - #14 )
+INFO  23:18:21,395 - #47 ibool
+INFO  23:18:21,395 - #6 =
+INFO  23:18:21,395 - #46 1
+INFO  23:18:21,395 - #7 ;
+INFO  23:18:21,395 - #4 }
+INFO  23:18:21,395 - #15 if
+INFO  23:18:21,396 - #13 (
+INFO  23:18:21,396 - #47 ibool
+INFO  23:18:21,396 - #14 )
+INFO  23:18:21,396 - #15 if
+INFO  23:18:21,396 - #13 (
+INFO  23:18:21,396 - #47 i
+INFO  23:18:21,396 - #27 ==
+INFO  23:18:21,396 - #45 5
+INFO  23:18:21,396 - #14 )
+INFO  23:18:21,396 - #20 print
+INFO  23:18:21,396 - #13 (
+INFO  23:18:21,396 - #45 1
+INFO  23:18:21,396 - #14 )
+INFO  23:18:21,396 - #7 ;
+INFO  23:18:21,396 - #26 else
+INFO  23:18:21,396 - #20 print
+INFO  23:18:21,396 - #13 (
+INFO  23:18:21,396 - #34 -
+INFO  23:18:21,396 - #45 1
+INFO  23:18:21,396 - #14 )
+INFO  23:18:21,396 - #7 ;
+INFO  23:18:21,396 - #47 niz
+INFO  23:18:21,396 - #6 =
+INFO  23:18:21,396 - #41 new
+INFO  23:18:21,396 - #47 int
+INFO  23:18:21,396 - #9 [
+INFO  23:18:21,396 - #45 3
+INFO  23:18:21,396 - #10 ]
+INFO  23:18:21,396 - #7 ;
+INFO  23:18:21,396 - #47 niz
+INFO  23:18:21,396 - #9 [
+INFO  23:18:21,396 - #45 0
+INFO  23:18:21,396 - #10 ]
+INFO  23:18:21,396 - #6 =
+INFO  23:18:21,396 - #45 1
+INFO  23:18:21,396 - #7 ;
+INFO  23:18:21,396 - #47 niz
+INFO  23:18:21,396 - #9 [
+INFO  23:18:21,396 - #45 1
+INFO  23:18:21,396 - #10 ]
+INFO  23:18:21,396 - #6 =
+INFO  23:18:21,397 - #45 2
+INFO  23:18:21,397 - #7 ;
+INFO  23:18:21,397 - #47 niz
+INFO  23:18:21,397 - #9 [
+INFO  23:18:21,397 - #45 2
+INFO  23:18:21,397 - #10 ]
+INFO  23:18:21,397 - #6 =
+INFO  23:18:21,397 - #47 sum
+INFO  23:18:21,397 - #13 (
+INFO  23:18:21,397 - #47 niz
+INFO  23:18:21,397 - #9 [
+INFO  23:18:21,397 - #45 1
+INFO  23:18:21,397 - #10 ]
+INFO  23:18:21,397 - #8 ,
+INFO  23:18:21,397 - #47 niz
+INFO  23:18:21,397 - #9 [
+INFO  23:18:21,397 - #45 0
+INFO  23:18:21,397 - #10 ]
+INFO  23:18:21,397 - #14 )
+INFO  23:18:21,397 - #33 +
+INFO  23:18:21,397 - #45 1
+INFO  23:18:21,397 - #7 ;
+INFO  23:18:21,397 - #15 if
+INFO  23:18:21,397 - #13 (
+INFO  23:18:21,397 - #47 niz
+INFO  23:18:21,397 - #9 [
+INFO  23:18:21,397 - #45 2
+INFO  23:18:21,397 - #10 ]
+INFO  23:18:21,397 - #27 ==
+INFO  23:18:21,397 - #45 4
+INFO  23:18:21,397 - #42 ||
+INFO  23:18:21,397 - #47 verify
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #20 print
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #47 ord
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #48 A
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #7 ;
+INFO  23:18:21,398 - #26 else
+INFO  23:18:21,398 - #20 print
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #47 ord
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #48 a
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #7 ;
+INFO  23:18:21,398 - #20 print
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #47 eol
+INFO  23:18:21,398 - #14 )
+INFO  23:18:21,398 - #7 ;
+INFO  23:18:21,398 - #47 i
+INFO  23:18:21,398 - #6 =
+INFO  23:18:21,398 - #45 0
+INFO  23:18:21,398 - #7 ;
+INFO  23:18:21,398 - #22 for
+INFO  23:18:21,398 - #13 (
+INFO  23:18:21,398 - #7 ;
+INFO  23:18:21,400 - #47 i
+INFO  23:18:21,400 - #30 <
+INFO  23:18:21,400 - #45 10
+INFO  23:18:21,400 - #7 ;
+INFO  23:18:21,400 - #14 )
+INFO  23:18:21,400 - #3 {
+INFO  23:18:21,400 - #15 if
+INFO  23:18:21,400 - #13 (
+INFO  23:18:21,400 - #47 i
+INFO  23:18:21,400 - #27 ==
+INFO  23:18:21,400 - #45 3
+INFO  23:18:21,400 - #14 )
+INFO  23:18:21,400 - #3 {
+INFO  23:18:21,400 - #47 i
+INFO  23:18:21,400 - #24 ++
+INFO  23:18:21,400 - #7 ;
+INFO  23:18:21,400 - #17 continue
+INFO  23:18:21,400 - #7 ;
+INFO  23:18:21,400 - #4 }
+INFO  23:18:21,400 - #15 if
+INFO  23:18:21,400 - #13 (
+INFO  23:18:21,400 - #47 i
+INFO  23:18:21,400 - #27 ==
+INFO  23:18:21,400 - #45 4
+INFO  23:18:21,400 - #14 )
+INFO  23:18:21,400 - #16 break
+INFO  23:18:21,400 - #7 ;
+INFO  23:18:21,400 - #47 i
+INFO  23:18:21,400 - #6 =
+INFO  23:18:21,400 - #47 inkrement
+INFO  23:18:21,400 - #13 (
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,401 - #8 ,
+INFO  23:18:21,401 - #45 1
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #4 }
+INFO  23:18:21,401 - #15 if
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,401 - #27 ==
+INFO  23:18:21,401 - #45 3
+INFO  23:18:21,401 - #43 &&
+INFO  23:18:21,401 - #47 verify
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #20 print
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #45 4
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #26 else
+INFO  23:18:21,401 - #20 print
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #34 -
+INFO  23:18:21,401 - #45 4
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #19 read
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 0
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #19 read
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 1
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #19 read
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 2
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #20 print
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 eol
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #20 print
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 sum
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 sum
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 0
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #8 ,
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 1
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #8 ,
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #9 [
+INFO  23:18:21,401 - #45 2
+INFO  23:18:21,401 - #10 ]
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #22 for
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,401 - #6 =
+INFO  23:18:21,401 - #45 0
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,401 - #30 <
+INFO  23:18:21,401 - #47 niz
+INFO  23:18:21,401 - #39 .
+INFO  23:18:21,401 - #40 length
+INFO  23:18:21,401 - #7 ;
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,401 - #24 ++
+INFO  23:18:21,401 - #14 )
+INFO  23:18:21,401 - #3 {
+INFO  23:18:21,401 - #20 print
+INFO  23:18:21,401 - #13 (
+INFO  23:18:21,401 - #47 i
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #4 }
+INFO  23:18:21,402 - #20 print
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #47 eol
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #20 print
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #47 inkrement
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #47 niz
+INFO  23:18:21,402 - #9 [
+INFO  23:18:21,402 - #45 2
+INFO  23:18:21,402 - #10 ]
+INFO  23:18:21,402 - #8 ,
+INFO  23:18:21,402 - #45 2
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #20 print
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #47 verify
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #44 ?
+INFO  23:18:21,402 - #48 t
+INFO  23:18:21,402 - #38 :
+INFO  23:18:21,402 - #48 f
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #22 for
+INFO  23:18:21,402 - #13 (
+INFO  23:18:21,402 - #47 i
+INFO  23:18:21,402 - #6 =
+INFO  23:18:21,402 - #45 0
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #47 i
+INFO  23:18:21,402 - #30 <
+INFO  23:18:21,402 - #45 10
+INFO  23:18:21,402 - #7 ;
+INFO  23:18:21,402 - #47 i
+INFO  23:18:21,402 - #24 ++
+INFO  23:18:21,402 - #14 )
+INFO  23:18:21,402 - #3 {
+INFO  23:18:21,402 - #21 switch
+INFO  23:18:21,403 - #13 (
+INFO  23:18:21,403 - #47 i
+INFO  23:18:21,403 - #33 +
+INFO  23:18:21,403 - #45 1
+INFO  23:18:21,403 - #14 )
+INFO  23:18:21,403 - #3 {
+INFO  23:18:21,403 - #23 case
+INFO  23:18:21,403 - #45 1
+INFO  23:18:21,403 - #38 :
+INFO  23:18:21,403 - #20 print
+INFO  23:18:21,403 - #13 (
+INFO  23:18:21,403 - #45 1
+INFO  23:18:21,403 - #14 )
+INFO  23:18:21,403 - #7 ;
+INFO  23:18:21,404 - #16 break
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #23 case
+INFO  23:18:21,404 - #45 3
+INFO  23:18:21,404 - #38 :
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #45 3
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #23 case
+INFO  23:18:21,404 - #45 2
+INFO  23:18:21,404 - #38 :
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #45 2
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #16 break
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #23 case
+INFO  23:18:21,404 - #45 5
+INFO  23:18:21,404 - #38 :
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #45 5
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #47 i
+INFO  23:18:21,404 - #6 =
+INFO  23:18:21,404 - #47 i
+INFO  23:18:21,404 - #33 +
+INFO  23:18:21,404 - #45 2
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #17 continue
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #23 case
+INFO  23:18:21,404 - #45 6
+INFO  23:18:21,404 - #38 :
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #45 6
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #23 case
+INFO  23:18:21,404 - #45 9
+INFO  23:18:21,404 - #38 :
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #45 9
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #4 }
+INFO  23:18:21,404 - #20 print
+INFO  23:18:21,404 - #13 (
+INFO  23:18:21,404 - #47 eol
+INFO  23:18:21,404 - #14 )
+INFO  23:18:21,404 - #7 ;
+INFO  23:18:21,404 - #4 }
+INFO  23:18:21,404 - #4 }
+INFO  23:18:21,404 - #4 }
+INFO  23:18:21,411 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Var(
+      ConVarEnumList_Var(
+        ConVarEnumList_Const(
+          ConVarEnumList_e(
+          ) [ConVarEnumList_e]
+          ConstDeclList(
+            Type(
+             int
+            ) [Type]
+            ConstDecl(
+             jedan
+              Constant_Number(
+               1
+              ) [Constant_Number]
+            ) [ConstDecl]
+            ConDeclAnother_e(
+            ) [ConDeclAnother_e]
+          ) [ConstDeclList]
+        ) [ConVarEnumList_Const]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_i(
+           i
+          ) [VarDecl_i]
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+        ) [VarDeclList]
+      ) [ConVarEnumList_Var]
+      VarDeclList(
+        Type(
+         bool
+        ) [Type]
+        VarDecl_i(
+         ibool
+        ) [VarDecl_i]
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_Square(
+       niz
+      ) [VarDecl_Square]
+      VarDeclAnother_e(
+      ) [VarDeclAnother_e]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_list(
+      MethodDeclList_list(
+        MethodDeclList_list(
+          MethodDeclList_e(
+          ) [MethodDeclList_e]
+          MethodDecl(
+            TypeVoid_Type(
+              Type(
+               int
+              ) [Type]
+             sum
+            ) [TypeVoid_Type]
+            FormList_pars(
+              FormPars_list(
+                TypeIdentSquare(
+                  Type(
+                   int
+                  ) [Type]
+                 z
+                  Square_e(
+                  ) [Square_e]
+                ) [TypeIdentSquare]
+              ) [FormPars_list]
+              FormParsAnother_coma(
+                FormParsAnother_e(
+                ) [FormParsAnother_e]
+                TypeIdentSquare(
+                  Type(
+                   int
+                  ) [Type]
+                 d
+                  Square_e(
+                  ) [Square_e]
+                ) [TypeIdentSquare]
+              ) [FormParsAnother_coma]
+            ) [FormList_pars]
+            VarDeclListTwo_e(
+            ) [VarDeclListTwo_e]
+            StatementList_list(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_RET(
+                Expr_term(
+                  AddopTermList_list(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Designator(
+                            Designator_simple(
+                             z
+                            ) [Designator_simple]
+                          ) [Factor_Designator]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                    Addop_1(
+                    ) [Addop_1]
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           d
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_list]
+                ) [Expr_term]
+              ) [Statement_RET]
+            ) [StatementList_list]
+          ) [MethodDecl]
+        ) [MethodDeclList_list]
+        MethodDecl(
+          TypeVoid_Type(
+            Type(
+             int
+            ) [Type]
+           inkrement
+          ) [TypeVoid_Type]
+          FormList_pars(
+            FormPars_list(
+              TypeIdentSquare(
+                Type(
+                 int
+                ) [Type]
+               a
+                Square_e(
+                ) [Square_e]
+              ) [TypeIdentSquare]
+            ) [FormPars_list]
+            FormParsAnother_coma(
+              FormParsAnother_e(
+              ) [FormParsAnother_e]
+              TypeIdentSquare(
+                Type(
+                 int
+                ) [Type]
+               inc
+                Square_e(
+                ) [Square_e]
+              ) [TypeIdentSquare]
+            ) [FormParsAnother_coma]
+          ) [FormList_pars]
+          VarDeclListTwo_list(
+            VarDeclListTwo_e(
+            ) [VarDeclListTwo_e]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_i(
+               pom
+              ) [VarDecl_i]
+              VarDeclAnother_e(
+              ) [VarDeclAnother_e]
+            ) [VarDeclList]
+          ) [VarDeclListTwo_list]
+          StatementList_list(
+            StatementList_list(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_IF(
+                IfStart(
+                ) [IfStart]
+                Condition_c(
+                  CondTerm_c(
+                    CondFact_rel(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Designator(
+                              Designator_simple(
+                               inc
+                              ) [Designator_simple]
+                            ) [Factor_Designator]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                      Relop_1(
+                      ) [Relop_1]
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Designator(
+                              Designator_simple(
+                               jedan
+                              ) [Designator_simple]
+                            ) [Factor_Designator]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [CondFact_rel]
+                  ) [CondTerm_c]
+                ) [Condition_c]
+                Statement_Designator(
+                  DesignatorOperation_EQ(
+                    Designator_simple(
+                     pom
+                    ) [Designator_simple]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Num(
+                             1
+                            ) [Factor_Num]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                  ) [DesignatorOperation_EQ]
+                ) [Statement_Designator]
+                StatementElse_else(
+                  ElseStart(
+                  ) [ElseStart]
+                  Statement_IF(
+                    IfStart(
+                    ) [IfStart]
+                    Condition_c(
+                      CondTerm_c(
+                        CondFact_rel(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   inc
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                          Relop_1(
+                          ) [Relop_1]
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Num(
+                                 2
+                                ) [Factor_Num]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [CondFact_rel]
+                      ) [CondTerm_c]
+                    ) [Condition_c]
+                    Statement_Designator(
+                      DesignatorOperation_EQ(
+                        Designator_simple(
+                         pom
+                        ) [Designator_simple]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_term(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   a
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [Expr_term]
+                      ) [DesignatorOperation_EQ]
+                    ) [Statement_Designator]
+                    StatementElse_e(
+                    ) [StatementElse_e]
+                  ) [Statement_IF]
+                ) [StatementElse_else]
+              ) [Statement_IF]
+            ) [StatementList_list]
+            Statement_RET(
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_FuncCall(
+                        Designator_simple(
+                         sum
+                        ) [Designator_simple]
+                        ActParsList_A(
+                          ActParsListDodatno(
+                          ) [ActParsListDodatno]
+                          ActPars(
+                            Expr_term(
+                              AddopTermList_term(
+                                Term_f(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    Factor_Designator(
+                                      Designator_simple(
+                                       a
+                                      ) [Designator_simple]
+                                    ) [Factor_Designator]
+                                  ) [Factor]
+                                ) [Term_f]
+                              ) [AddopTermList_term]
+                            ) [Expr_term]
+                          ) [ActPars]
+                          ActParsAnother_list(
+                            ActPars(
+                              Expr_term(
+                                AddopTermList_term(
+                                  Term_f(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      Factor_Designator(
+                                        Designator_simple(
+                                         pom
+                                        ) [Designator_simple]
+                                      ) [Factor_Designator]
+                                    ) [Factor]
+                                  ) [Term_f]
+                                ) [AddopTermList_term]
+                              ) [Expr_term]
+                            ) [ActPars]
+                            ActParsAnother_e(
+                            ) [ActParsAnother_e]
+                          ) [ActParsAnother_list]
+                        ) [ActParsList_A]
+                      ) [Factor_FuncCall]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [Statement_RET]
+          ) [StatementList_list]
+        ) [MethodDecl]
+      ) [MethodDeclList_list]
+      MethodDecl(
+        TypeVoid_Type(
+          Type(
+           bool
+          ) [Type]
+         verify
+        ) [TypeVoid_Type]
+        FormList_e(
+        ) [FormList_e]
+        VarDeclListTwo_e(
+        ) [VarDeclListTwo_e]
+        StatementList_list(
+          StatementList_list(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_PRINT(
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Char(
+                       v
+                      ) [Factor_Char]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+              NumberList_e(
+              ) [NumberList_e]
+            ) [Statement_PRINT]
+          ) [StatementList_list]
+          Statement_RET(
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Bool(
+                     0
+                    ) [Factor_Bool]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+          ) [Statement_RET]
+        ) [StatementList_list]
+      ) [MethodDecl]
+    ) [MethodDeclList_list]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_list(
+            StatementList_list(
+              StatementList_list(
+                StatementList_list(
+                  StatementList_list(
+                    StatementList_list(
+                      StatementList_list(
+                        StatementList_list(
+                          StatementList_list(
+                            StatementList_list(
+                              StatementList_list(
+                                StatementList_list(
+                                  StatementList_list(
+                                    StatementList_list(
+                                      StatementList_list(
+                                        StatementList_list(
+                                          StatementList_list(
+                                            StatementList_list(
+                                              StatementList_list(
+                                                StatementList_list(
+                                                  StatementList_list(
+                                                    StatementList_list(
+                                                      StatementList_e(
+                                                      ) [StatementList_e]
+                                                      Statement_IF(
+                                                        IfStart(
+                                                        ) [IfStart]
+                                                        Condition_c(
+                                                          CondTerm_c(
+                                                            CondFact_rel(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Num(
+                                                                     1
+                                                                    ) [Factor_Num]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                              Relop_2(
+                                                              ) [Relop_2]
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Num(
+                                                                     1
+                                                                    ) [Factor_Num]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [CondFact_rel]
+                                                          ) [CondTerm_c]
+                                                        ) [Condition_c]
+                                                        Statement_PRINT(
+                                                          Expr_term(
+                                                            AddopTermList_term(
+                                                              Term_f(
+                                                                Factor(
+                                                                  Unary_m(
+                                                                  ) [Unary_m]
+                                                                  Factor_Num(
+                                                                   6
+                                                                  ) [Factor_Num]
+                                                                ) [Factor]
+                                                              ) [Term_f]
+                                                            ) [AddopTermList_term]
+                                                          ) [Expr_term]
+                                                          NumberList_e(
+                                                          ) [NumberList_e]
+                                                        ) [Statement_PRINT]
+                                                        StatementElse_else(
+                                                          ElseStart(
+                                                          ) [ElseStart]
+                                                          Statement_PRINT(
+                                                            Expr_term(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Num(
+                                                                     0
+                                                                    ) [Factor_Num]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [Expr_term]
+                                                            NumberList_e(
+                                                            ) [NumberList_e]
+                                                          ) [Statement_PRINT]
+                                                        ) [StatementElse_else]
+                                                      ) [Statement_IF]
+                                                    ) [StatementList_list]
+                                                    Statement_Designator(
+                                                      DesignatorOperation_EQ(
+                                                        Designator_simple(
+                                                         ibool
+                                                        ) [Designator_simple]
+                                                        Assignop(
+                                                        ) [Assignop]
+                                                        Expr_term(
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Bool(
+                                                                 0
+                                                                ) [Factor_Bool]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                        ) [Expr_term]
+                                                      ) [DesignatorOperation_EQ]
+                                                    ) [Statement_Designator]
+                                                  ) [StatementList_list]
+                                                  Statement_Designator(
+                                                    DesignatorOperation_EQ(
+                                                      Designator_simple(
+                                                       i
+                                                      ) [Designator_simple]
+                                                      Assignop(
+                                                      ) [Assignop]
+                                                      Expr_term(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Num(
+                                                               0
+                                                              ) [Factor_Num]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [Expr_term]
+                                                    ) [DesignatorOperation_EQ]
+                                                  ) [Statement_Designator]
+                                                ) [StatementList_list]
+                                                Statement_FOR(
+                                                  ForStart(
+                                                  ) [ForStart]
+                                                  DesignatorStatementList_d(
+                                                    DesignatorOperation_EQ(
+                                                      Designator_simple(
+                                                       i
+                                                      ) [Designator_simple]
+                                                      Assignop(
+                                                      ) [Assignop]
+                                                      Expr_term(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Num(
+                                                               0
+                                                              ) [Factor_Num]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [Expr_term]
+                                                    ) [DesignatorOperation_EQ]
+                                                  ) [DesignatorStatementList_d]
+                                                  CondStart(
+                                                  ) [CondStart]
+                                                  ConditionList_c(
+                                                    Condition_c(
+                                                      CondTerm_c(
+                                                        CondFact_rel(
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Designator(
+                                                                  Designator_simple(
+                                                                   i
+                                                                  ) [Designator_simple]
+                                                                ) [Factor_Designator]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                          Relop_5(
+                                                          ) [Relop_5]
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Num(
+                                                                 5
+                                                                ) [Factor_Num]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                        ) [CondFact_rel]
+                                                      ) [CondTerm_c]
+                                                    ) [Condition_c]
+                                                  ) [ConditionList_c]
+                                                  EndCond(
+                                                  ) [EndCond]
+                                                  DesignatorStatementList_d(
+                                                    DesignatorOperation_INC(
+                                                      Designator_simple(
+                                                       i
+                                                      ) [Designator_simple]
+                                                    ) [DesignatorOperation_INC]
+                                                  ) [DesignatorStatementList_d]
+                                                  EndSt(
+                                                  ) [EndSt]
+                                                  Statement_CURLY(
+                                                    StatementList_list(
+                                                      StatementList_e(
+                                                      ) [StatementList_e]
+                                                      Statement_IF(
+                                                        IfStart(
+                                                        ) [IfStart]
+                                                        Condition_c(
+                                                          CondTerm_c(
+                                                            CondFact_rel(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Designator(
+                                                                      Designator_simple(
+                                                                       i
+                                                                      ) [Designator_simple]
+                                                                    ) [Factor_Designator]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                              Relop_1(
+                                                              ) [Relop_1]
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Num(
+                                                                     2
+                                                                    ) [Factor_Num]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [CondFact_rel]
+                                                          ) [CondTerm_c]
+                                                        ) [Condition_c]
+                                                        Statement_Designator(
+                                                          DesignatorOperation_EQ(
+                                                            Designator_simple(
+                                                             ibool
+                                                            ) [Designator_simple]
+                                                            Assignop(
+                                                            ) [Assignop]
+                                                            Expr_term(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Bool(
+                                                                     1
+                                                                    ) [Factor_Bool]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [Expr_term]
+                                                          ) [DesignatorOperation_EQ]
+                                                        ) [Statement_Designator]
+                                                        StatementElse_e(
+                                                        ) [StatementElse_e]
+                                                      ) [Statement_IF]
+                                                    ) [StatementList_list]
+                                                  ) [Statement_CURLY]
+                                                ) [Statement_FOR]
+                                              ) [StatementList_list]
+                                              Statement_IF(
+                                                IfStart(
+                                                ) [IfStart]
+                                                Condition_c(
+                                                  CondTerm_c(
+                                                    CondFact_simple(
+                                                      AddopTermList_term(
+                                                        Term_f(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            Factor_Designator(
+                                                              Designator_simple(
+                                                               ibool
+                                                              ) [Designator_simple]
+                                                            ) [Factor_Designator]
+                                                          ) [Factor]
+                                                        ) [Term_f]
+                                                      ) [AddopTermList_term]
+                                                    ) [CondFact_simple]
+                                                  ) [CondTerm_c]
+                                                ) [Condition_c]
+                                                Statement_IF(
+                                                  IfStart(
+                                                  ) [IfStart]
+                                                  Condition_c(
+                                                    CondTerm_c(
+                                                      CondFact_rel(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Designator(
+                                                                Designator_simple(
+                                                                 i
+                                                                ) [Designator_simple]
+                                                              ) [Factor_Designator]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                        Relop_1(
+                                                        ) [Relop_1]
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Num(
+                                                               5
+                                                              ) [Factor_Num]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [CondFact_rel]
+                                                    ) [CondTerm_c]
+                                                  ) [Condition_c]
+                                                  Statement_PRINT(
+                                                    Expr_term(
+                                                      AddopTermList_term(
+                                                        Term_f(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            Factor_Num(
+                                                             1
+                                                            ) [Factor_Num]
+                                                          ) [Factor]
+                                                        ) [Term_f]
+                                                      ) [AddopTermList_term]
+                                                    ) [Expr_term]
+                                                    NumberList_e(
+                                                    ) [NumberList_e]
+                                                  ) [Statement_PRINT]
+                                                  StatementElse_else(
+                                                    ElseStart(
+                                                    ) [ElseStart]
+                                                    Statement_PRINT(
+                                                      Expr_term(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_m(
+                                                              ) [Unary_m]
+                                                              Factor_Num(
+                                                               1
+                                                              ) [Factor_Num]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [Expr_term]
+                                                      NumberList_e(
+                                                      ) [NumberList_e]
+                                                    ) [Statement_PRINT]
+                                                  ) [StatementElse_else]
+                                                ) [Statement_IF]
+                                                StatementElse_e(
+                                                ) [StatementElse_e]
+                                              ) [Statement_IF]
+                                            ) [StatementList_list]
+                                            Statement_Designator(
+                                              DesignatorOperation_EQ(
+                                                Designator_simple(
+                                                 niz
+                                                ) [Designator_simple]
+                                                Assignop(
+                                                ) [Assignop]
+                                                Expr_term(
+                                                  AddopTermList_term(
+                                                    Term_f(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        Factor_NewArray(
+                                                          Type(
+                                                           int
+                                                          ) [Type]
+                                                          Expr_term(
+                                                            AddopTermList_term(
+                                                              Term_f(
+                                                                Factor(
+                                                                  Unary_e(
+                                                                  ) [Unary_e]
+                                                                  Factor_Num(
+                                                                   3
+                                                                  ) [Factor_Num]
+                                                                ) [Factor]
+                                                              ) [Term_f]
+                                                            ) [AddopTermList_term]
+                                                          ) [Expr_term]
+                                                        ) [Factor_NewArray]
+                                                      ) [Factor]
+                                                    ) [Term_f]
+                                                  ) [AddopTermList_term]
+                                                ) [Expr_term]
+                                              ) [DesignatorOperation_EQ]
+                                            ) [Statement_Designator]
+                                          ) [StatementList_list]
+                                          Statement_Designator(
+                                            DesignatorOperation_EQ(
+                                              Designator_elem(
+                                                DesignatorName(
+                                                 niz
+                                                ) [DesignatorName]
+                                                Expr_term(
+                                                  AddopTermList_term(
+                                                    Term_f(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        Factor_Num(
+                                                         0
+                                                        ) [Factor_Num]
+                                                      ) [Factor]
+                                                    ) [Term_f]
+                                                  ) [AddopTermList_term]
+                                                ) [Expr_term]
+                                              ) [Designator_elem]
+                                              Assignop(
+                                              ) [Assignop]
+                                              Expr_term(
+                                                AddopTermList_term(
+                                                  Term_f(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      Factor_Num(
+                                                       1
+                                                      ) [Factor_Num]
+                                                    ) [Factor]
+                                                  ) [Term_f]
+                                                ) [AddopTermList_term]
+                                              ) [Expr_term]
+                                            ) [DesignatorOperation_EQ]
+                                          ) [Statement_Designator]
+                                        ) [StatementList_list]
+                                        Statement_Designator(
+                                          DesignatorOperation_EQ(
+                                            Designator_elem(
+                                              DesignatorName(
+                                               niz
+                                              ) [DesignatorName]
+                                              Expr_term(
+                                                AddopTermList_term(
+                                                  Term_f(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      Factor_Num(
+                                                       1
+                                                      ) [Factor_Num]
+                                                    ) [Factor]
+                                                  ) [Term_f]
+                                                ) [AddopTermList_term]
+                                              ) [Expr_term]
+                                            ) [Designator_elem]
+                                            Assignop(
+                                            ) [Assignop]
+                                            Expr_term(
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Num(
+                                                     2
+                                                    ) [Factor_Num]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                            ) [Expr_term]
+                                          ) [DesignatorOperation_EQ]
+                                        ) [Statement_Designator]
+                                      ) [StatementList_list]
+                                      Statement_Designator(
+                                        DesignatorOperation_EQ(
+                                          Designator_elem(
+                                            DesignatorName(
+                                             niz
+                                            ) [DesignatorName]
+                                            Expr_term(
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Num(
+                                                     2
+                                                    ) [Factor_Num]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                            ) [Expr_term]
+                                          ) [Designator_elem]
+                                          Assignop(
+                                          ) [Assignop]
+                                          Expr_term(
+                                            AddopTermList_list(
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_FuncCall(
+                                                      Designator_simple(
+                                                       sum
+                                                      ) [Designator_simple]
+                                                      ActParsList_A(
+                                                        ActParsListDodatno(
+                                                        ) [ActParsListDodatno]
+                                                        ActPars(
+                                                          Expr_term(
+                                                            AddopTermList_term(
+                                                              Term_f(
+                                                                Factor(
+                                                                  Unary_e(
+                                                                  ) [Unary_e]
+                                                                  Factor_Designator(
+                                                                    Designator_elem(
+                                                                      DesignatorName(
+                                                                       niz
+                                                                      ) [DesignatorName]
+                                                                      Expr_term(
+                                                                        AddopTermList_term(
+                                                                          Term_f(
+                                                                            Factor(
+                                                                              Unary_e(
+                                                                              ) [Unary_e]
+                                                                              Factor_Num(
+                                                                               1
+                                                                              ) [Factor_Num]
+                                                                            ) [Factor]
+                                                                          ) [Term_f]
+                                                                        ) [AddopTermList_term]
+                                                                      ) [Expr_term]
+                                                                    ) [Designator_elem]
+                                                                  ) [Factor_Designator]
+                                                                ) [Factor]
+                                                              ) [Term_f]
+                                                            ) [AddopTermList_term]
+                                                          ) [Expr_term]
+                                                        ) [ActPars]
+                                                        ActParsAnother_list(
+                                                          ActPars(
+                                                            Expr_term(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Designator(
+                                                                      Designator_elem(
+                                                                        DesignatorName(
+                                                                         niz
+                                                                        ) [DesignatorName]
+                                                                        Expr_term(
+                                                                          AddopTermList_term(
+                                                                            Term_f(
+                                                                              Factor(
+                                                                                Unary_e(
+                                                                                ) [Unary_e]
+                                                                                Factor_Num(
+                                                                                 0
+                                                                                ) [Factor_Num]
+                                                                              ) [Factor]
+                                                                            ) [Term_f]
+                                                                          ) [AddopTermList_term]
+                                                                        ) [Expr_term]
+                                                                      ) [Designator_elem]
+                                                                    ) [Factor_Designator]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [Expr_term]
+                                                          ) [ActPars]
+                                                          ActParsAnother_e(
+                                                          ) [ActParsAnother_e]
+                                                        ) [ActParsAnother_list]
+                                                      ) [ActParsList_A]
+                                                    ) [Factor_FuncCall]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                              Addop_1(
+                                              ) [Addop_1]
+                                              Term_f(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  Factor_Num(
+                                                   1
+                                                  ) [Factor_Num]
+                                                ) [Factor]
+                                              ) [Term_f]
+                                            ) [AddopTermList_list]
+                                          ) [Expr_term]
+                                        ) [DesignatorOperation_EQ]
+                                      ) [Statement_Designator]
+                                    ) [StatementList_list]
+                                    Statement_IF(
+                                      IfStart(
+                                      ) [IfStart]
+                                      Condition_or(
+                                        Condition_c(
+                                          CondTerm_c(
+                                            CondFact_rel(
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Designator(
+                                                      Designator_elem(
+                                                        DesignatorName(
+                                                         niz
+                                                        ) [DesignatorName]
+                                                        Expr_term(
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Num(
+                                                                 2
+                                                                ) [Factor_Num]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                        ) [Expr_term]
+                                                      ) [Designator_elem]
+                                                    ) [Factor_Designator]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                              Relop_1(
+                                              ) [Relop_1]
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Num(
+                                                     4
+                                                    ) [Factor_Num]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                            ) [CondFact_rel]
+                                          ) [CondTerm_c]
+                                        ) [Condition_c]
+                                        OrStart(
+                                        ) [OrStart]
+                                        CondTerm_c(
+                                          CondFact_simple(
+                                            AddopTermList_term(
+                                              Term_f(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  Factor_FuncCall(
+                                                    Designator_simple(
+                                                     verify
+                                                    ) [Designator_simple]
+                                                    ActParsList_e(
+                                                      ActParsListDodatno(
+                                                      ) [ActParsListDodatno]
+                                                    ) [ActParsList_e]
+                                                  ) [Factor_FuncCall]
+                                                ) [Factor]
+                                              ) [Term_f]
+                                            ) [AddopTermList_term]
+                                          ) [CondFact_simple]
+                                        ) [CondTerm_c]
+                                      ) [Condition_or]
+                                      Statement_PRINT(
+                                        Expr_term(
+                                          AddopTermList_term(
+                                            Term_f(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                Factor_FuncCall(
+                                                  Designator_simple(
+                                                   ord
+                                                  ) [Designator_simple]
+                                                  ActParsList_A(
+                                                    ActParsListDodatno(
+                                                    ) [ActParsListDodatno]
+                                                    ActPars(
+                                                      Expr_term(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Char(
+                                                               A
+                                                              ) [Factor_Char]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [Expr_term]
+                                                    ) [ActPars]
+                                                    ActParsAnother_e(
+                                                    ) [ActParsAnother_e]
+                                                  ) [ActParsList_A]
+                                                ) [Factor_FuncCall]
+                                              ) [Factor]
+                                            ) [Term_f]
+                                          ) [AddopTermList_term]
+                                        ) [Expr_term]
+                                        NumberList_e(
+                                        ) [NumberList_e]
+                                      ) [Statement_PRINT]
+                                      StatementElse_else(
+                                        ElseStart(
+                                        ) [ElseStart]
+                                        Statement_PRINT(
+                                          Expr_term(
+                                            AddopTermList_term(
+                                              Term_f(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  Factor_FuncCall(
+                                                    Designator_simple(
+                                                     ord
+                                                    ) [Designator_simple]
+                                                    ActParsList_A(
+                                                      ActParsListDodatno(
+                                                      ) [ActParsListDodatno]
+                                                      ActPars(
+                                                        Expr_term(
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Char(
+                                                                 a
+                                                                ) [Factor_Char]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                        ) [Expr_term]
+                                                      ) [ActPars]
+                                                      ActParsAnother_e(
+                                                      ) [ActParsAnother_e]
+                                                    ) [ActParsList_A]
+                                                  ) [Factor_FuncCall]
+                                                ) [Factor]
+                                              ) [Term_f]
+                                            ) [AddopTermList_term]
+                                          ) [Expr_term]
+                                          NumberList_e(
+                                          ) [NumberList_e]
+                                        ) [Statement_PRINT]
+                                      ) [StatementElse_else]
+                                    ) [Statement_IF]
+                                  ) [StatementList_list]
+                                  Statement_PRINT(
+                                    Expr_term(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Designator(
+                                              Designator_simple(
+                                               eol
+                                              ) [Designator_simple]
+                                            ) [Factor_Designator]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                    ) [Expr_term]
+                                    NumberList_e(
+                                    ) [NumberList_e]
+                                  ) [Statement_PRINT]
+                                ) [StatementList_list]
+                                Statement_Designator(
+                                  DesignatorOperation_EQ(
+                                    Designator_simple(
+                                     i
+                                    ) [Designator_simple]
+                                    Assignop(
+                                    ) [Assignop]
+                                    Expr_term(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Num(
+                                             0
+                                            ) [Factor_Num]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                    ) [Expr_term]
+                                  ) [DesignatorOperation_EQ]
+                                ) [Statement_Designator]
+                              ) [StatementList_list]
+                              Statement_FOR(
+                                ForStart(
+                                ) [ForStart]
+                                DesignatorStatementList_e(
+                                ) [DesignatorStatementList_e]
+                                CondStart(
+                                ) [CondStart]
+                                ConditionList_c(
+                                  Condition_c(
+                                    CondTerm_c(
+                                      CondFact_rel(
+                                        AddopTermList_term(
+                                          Term_f(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              Factor_Designator(
+                                                Designator_simple(
+                                                 i
+                                                ) [Designator_simple]
+                                              ) [Factor_Designator]
+                                            ) [Factor]
+                                          ) [Term_f]
+                                        ) [AddopTermList_term]
+                                        Relop_5(
+                                        ) [Relop_5]
+                                        AddopTermList_term(
+                                          Term_f(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              Factor_Num(
+                                               10
+                                              ) [Factor_Num]
+                                            ) [Factor]
+                                          ) [Term_f]
+                                        ) [AddopTermList_term]
+                                      ) [CondFact_rel]
+                                    ) [CondTerm_c]
+                                  ) [Condition_c]
+                                ) [ConditionList_c]
+                                EndCond(
+                                ) [EndCond]
+                                DesignatorStatementList_e(
+                                ) [DesignatorStatementList_e]
+                                EndSt(
+                                ) [EndSt]
+                                Statement_CURLY(
+                                  StatementList_list(
+                                    StatementList_list(
+                                      StatementList_list(
+                                        StatementList_e(
+                                        ) [StatementList_e]
+                                        Statement_IF(
+                                          IfStart(
+                                          ) [IfStart]
+                                          Condition_c(
+                                            CondTerm_c(
+                                              CondFact_rel(
+                                                AddopTermList_term(
+                                                  Term_f(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      Factor_Designator(
+                                                        Designator_simple(
+                                                         i
+                                                        ) [Designator_simple]
+                                                      ) [Factor_Designator]
+                                                    ) [Factor]
+                                                  ) [Term_f]
+                                                ) [AddopTermList_term]
+                                                Relop_1(
+                                                ) [Relop_1]
+                                                AddopTermList_term(
+                                                  Term_f(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      Factor_Num(
+                                                       3
+                                                      ) [Factor_Num]
+                                                    ) [Factor]
+                                                  ) [Term_f]
+                                                ) [AddopTermList_term]
+                                              ) [CondFact_rel]
+                                            ) [CondTerm_c]
+                                          ) [Condition_c]
+                                          Statement_CURLY(
+                                            StatementList_list(
+                                              StatementList_list(
+                                                StatementList_e(
+                                                ) [StatementList_e]
+                                                Statement_Designator(
+                                                  DesignatorOperation_INC(
+                                                    Designator_simple(
+                                                     i
+                                                    ) [Designator_simple]
+                                                  ) [DesignatorOperation_INC]
+                                                ) [Statement_Designator]
+                                              ) [StatementList_list]
+                                              Statement_CONT(
+                                              ) [Statement_CONT]
+                                            ) [StatementList_list]
+                                          ) [Statement_CURLY]
+                                          StatementElse_e(
+                                          ) [StatementElse_e]
+                                        ) [Statement_IF]
+                                      ) [StatementList_list]
+                                      Statement_IF(
+                                        IfStart(
+                                        ) [IfStart]
+                                        Condition_c(
+                                          CondTerm_c(
+                                            CondFact_rel(
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Designator(
+                                                      Designator_simple(
+                                                       i
+                                                      ) [Designator_simple]
+                                                    ) [Factor_Designator]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                              Relop_1(
+                                              ) [Relop_1]
+                                              AddopTermList_term(
+                                                Term_f(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    Factor_Num(
+                                                     4
+                                                    ) [Factor_Num]
+                                                  ) [Factor]
+                                                ) [Term_f]
+                                              ) [AddopTermList_term]
+                                            ) [CondFact_rel]
+                                          ) [CondTerm_c]
+                                        ) [Condition_c]
+                                        Statement_BREAK(
+                                        ) [Statement_BREAK]
+                                        StatementElse_e(
+                                        ) [StatementElse_e]
+                                      ) [Statement_IF]
+                                    ) [StatementList_list]
+                                    Statement_Designator(
+                                      DesignatorOperation_EQ(
+                                        Designator_simple(
+                                         i
+                                        ) [Designator_simple]
+                                        Assignop(
+                                        ) [Assignop]
+                                        Expr_term(
+                                          AddopTermList_term(
+                                            Term_f(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                Factor_FuncCall(
+                                                  Designator_simple(
+                                                   inkrement
+                                                  ) [Designator_simple]
+                                                  ActParsList_A(
+                                                    ActParsListDodatno(
+                                                    ) [ActParsListDodatno]
+                                                    ActPars(
+                                                      Expr_term(
+                                                        AddopTermList_term(
+                                                          Term_f(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              Factor_Designator(
+                                                                Designator_simple(
+                                                                 i
+                                                                ) [Designator_simple]
+                                                              ) [Factor_Designator]
+                                                            ) [Factor]
+                                                          ) [Term_f]
+                                                        ) [AddopTermList_term]
+                                                      ) [Expr_term]
+                                                    ) [ActPars]
+                                                    ActParsAnother_list(
+                                                      ActPars(
+                                                        Expr_term(
+                                                          AddopTermList_term(
+                                                            Term_f(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                Factor_Num(
+                                                                 1
+                                                                ) [Factor_Num]
+                                                              ) [Factor]
+                                                            ) [Term_f]
+                                                          ) [AddopTermList_term]
+                                                        ) [Expr_term]
+                                                      ) [ActPars]
+                                                      ActParsAnother_e(
+                                                      ) [ActParsAnother_e]
+                                                    ) [ActParsAnother_list]
+                                                  ) [ActParsList_A]
+                                                ) [Factor_FuncCall]
+                                              ) [Factor]
+                                            ) [Term_f]
+                                          ) [AddopTermList_term]
+                                        ) [Expr_term]
+                                      ) [DesignatorOperation_EQ]
+                                    ) [Statement_Designator]
+                                  ) [StatementList_list]
+                                ) [Statement_CURLY]
+                              ) [Statement_FOR]
+                            ) [StatementList_list]
+                            Statement_IF(
+                              IfStart(
+                              ) [IfStart]
+                              Condition_c(
+                                CondTerm_and(
+                                  CondTerm_c(
+                                    CondFact_rel(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Designator(
+                                              Designator_simple(
+                                               i
+                                              ) [Designator_simple]
+                                            ) [Factor_Designator]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                      Relop_1(
+                                      ) [Relop_1]
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Num(
+                                             3
+                                            ) [Factor_Num]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                    ) [CondFact_rel]
+                                  ) [CondTerm_c]
+                                  CondFact_simple(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_FuncCall(
+                                            Designator_simple(
+                                             verify
+                                            ) [Designator_simple]
+                                            ActParsList_e(
+                                              ActParsListDodatno(
+                                              ) [ActParsListDodatno]
+                                            ) [ActParsList_e]
+                                          ) [Factor_FuncCall]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                  ) [CondFact_simple]
+                                ) [CondTerm_and]
+                              ) [Condition_c]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         4
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                              StatementElse_else(
+                                ElseStart(
+                                ) [ElseStart]
+                                Statement_PRINT(
+                                  Expr_term(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_m(
+                                          ) [Unary_m]
+                                          Factor_Num(
+                                           4
+                                          ) [Factor_Num]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                  ) [Expr_term]
+                                  NumberList_e(
+                                  ) [NumberList_e]
+                                ) [Statement_PRINT]
+                              ) [StatementElse_else]
+                            ) [Statement_IF]
+                          ) [StatementList_list]
+                          Statement_READ(
+                            Designator_elem(
+                              DesignatorName(
+                               niz
+                              ) [DesignatorName]
+                              Expr_term(
+                                AddopTermList_term(
+                                  Term_f(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      Factor_Num(
+                                       0
+                                      ) [Factor_Num]
+                                    ) [Factor]
+                                  ) [Term_f]
+                                ) [AddopTermList_term]
+                              ) [Expr_term]
+                            ) [Designator_elem]
+                          ) [Statement_READ]
+                        ) [StatementList_list]
+                        Statement_READ(
+                          Designator_elem(
+                            DesignatorName(
+                             niz
+                            ) [DesignatorName]
+                            Expr_term(
+                              AddopTermList_term(
+                                Term_f(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    Factor_Num(
+                                     1
+                                    ) [Factor_Num]
+                                  ) [Factor]
+                                ) [Term_f]
+                              ) [AddopTermList_term]
+                            ) [Expr_term]
+                          ) [Designator_elem]
+                        ) [Statement_READ]
+                      ) [StatementList_list]
+                      Statement_READ(
+                        Designator_elem(
+                          DesignatorName(
+                           niz
+                          ) [DesignatorName]
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   2
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                        ) [Designator_elem]
+                      ) [Statement_READ]
+                    ) [StatementList_list]
+                    Statement_PRINT(
+                      Expr_term(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Designator(
+                                Designator_simple(
+                                 eol
+                                ) [Designator_simple]
+                              ) [Factor_Designator]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [Expr_term]
+                      NumberList_e(
+                      ) [NumberList_e]
+                    ) [Statement_PRINT]
+                  ) [StatementList_list]
+                  Statement_PRINT(
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_FuncCall(
+                              Designator_simple(
+                               sum
+                              ) [Designator_simple]
+                              ActParsList_A(
+                                ActParsListDodatno(
+                                ) [ActParsListDodatno]
+                                ActPars(
+                                  Expr_term(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_FuncCall(
+                                            Designator_simple(
+                                             sum
+                                            ) [Designator_simple]
+                                            ActParsList_A(
+                                              ActParsListDodatno(
+                                              ) [ActParsListDodatno]
+                                              ActPars(
+                                                Expr_term(
+                                                  AddopTermList_term(
+                                                    Term_f(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        Factor_Designator(
+                                                          Designator_elem(
+                                                            DesignatorName(
+                                                             niz
+                                                            ) [DesignatorName]
+                                                            Expr_term(
+                                                              AddopTermList_term(
+                                                                Term_f(
+                                                                  Factor(
+                                                                    Unary_e(
+                                                                    ) [Unary_e]
+                                                                    Factor_Num(
+                                                                     0
+                                                                    ) [Factor_Num]
+                                                                  ) [Factor]
+                                                                ) [Term_f]
+                                                              ) [AddopTermList_term]
+                                                            ) [Expr_term]
+                                                          ) [Designator_elem]
+                                                        ) [Factor_Designator]
+                                                      ) [Factor]
+                                                    ) [Term_f]
+                                                  ) [AddopTermList_term]
+                                                ) [Expr_term]
+                                              ) [ActPars]
+                                              ActParsAnother_list(
+                                                ActPars(
+                                                  Expr_term(
+                                                    AddopTermList_term(
+                                                      Term_f(
+                                                        Factor(
+                                                          Unary_e(
+                                                          ) [Unary_e]
+                                                          Factor_Designator(
+                                                            Designator_elem(
+                                                              DesignatorName(
+                                                               niz
+                                                              ) [DesignatorName]
+                                                              Expr_term(
+                                                                AddopTermList_term(
+                                                                  Term_f(
+                                                                    Factor(
+                                                                      Unary_e(
+                                                                      ) [Unary_e]
+                                                                      Factor_Num(
+                                                                       1
+                                                                      ) [Factor_Num]
+                                                                    ) [Factor]
+                                                                  ) [Term_f]
+                                                                ) [AddopTermList_term]
+                                                              ) [Expr_term]
+                                                            ) [Designator_elem]
+                                                          ) [Factor_Designator]
+                                                        ) [Factor]
+                                                      ) [Term_f]
+                                                    ) [AddopTermList_term]
+                                                  ) [Expr_term]
+                                                ) [ActPars]
+                                                ActParsAnother_e(
+                                                ) [ActParsAnother_e]
+                                              ) [ActParsAnother_list]
+                                            ) [ActParsList_A]
+                                          ) [Factor_FuncCall]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                  ) [Expr_term]
+                                ) [ActPars]
+                                ActParsAnother_list(
+                                  ActPars(
+                                    Expr_term(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Designator(
+                                              Designator_elem(
+                                                DesignatorName(
+                                                 niz
+                                                ) [DesignatorName]
+                                                Expr_term(
+                                                  AddopTermList_term(
+                                                    Term_f(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        Factor_Num(
+                                                         2
+                                                        ) [Factor_Num]
+                                                      ) [Factor]
+                                                    ) [Term_f]
+                                                  ) [AddopTermList_term]
+                                                ) [Expr_term]
+                                              ) [Designator_elem]
+                                            ) [Factor_Designator]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                    ) [Expr_term]
+                                  ) [ActPars]
+                                  ActParsAnother_e(
+                                  ) [ActParsAnother_e]
+                                ) [ActParsAnother_list]
+                              ) [ActParsList_A]
+                            ) [Factor_FuncCall]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                    NumberList_e(
+                    ) [NumberList_e]
+                  ) [Statement_PRINT]
+                ) [StatementList_list]
+                Statement_FOR(
+                  ForStart(
+                  ) [ForStart]
+                  DesignatorStatementList_d(
+                    DesignatorOperation_EQ(
+                      Designator_simple(
+                       i
+                      ) [Designator_simple]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_term(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Num(
+                               0
+                              ) [Factor_Num]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [Expr_term]
+                    ) [DesignatorOperation_EQ]
+                  ) [DesignatorStatementList_d]
+                  CondStart(
+                  ) [CondStart]
+                  ConditionList_c(
+                    Condition_c(
+                      CondTerm_c(
+                        CondFact_rel(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   i
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                          Relop_5(
+                          ) [Relop_5]
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designato_len(
+                                    DesignatorName(
+                                     niz
+                                    ) [DesignatorName]
+                                  ) [Designato_len]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [CondFact_rel]
+                      ) [CondTerm_c]
+                    ) [Condition_c]
+                  ) [ConditionList_c]
+                  EndCond(
+                  ) [EndCond]
+                  DesignatorStatementList_d(
+                    DesignatorOperation_INC(
+                      Designator_simple(
+                       i
+                      ) [Designator_simple]
+                    ) [DesignatorOperation_INC]
+                  ) [DesignatorStatementList_d]
+                  EndSt(
+                  ) [EndSt]
+                  Statement_CURLY(
+                    StatementList_list(
+                      StatementList_e(
+                      ) [StatementList_e]
+                      Statement_PRINT(
+                        Expr_term(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   i
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [Expr_term]
+                        NumberList_e(
+                        ) [NumberList_e]
+                      ) [Statement_PRINT]
+                    ) [StatementList_list]
+                  ) [Statement_CURLY]
+                ) [Statement_FOR]
+              ) [StatementList_list]
+              Statement_PRINT(
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           eol
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+                NumberList_e(
+                ) [NumberList_e]
+              ) [Statement_PRINT]
+            ) [StatementList_list]
+            Statement_PRINT(
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_FuncCall(
+                        Designator_simple(
+                         inkrement
+                        ) [Designator_simple]
+                        ActParsList_A(
+                          ActParsListDodatno(
+                          ) [ActParsListDodatno]
+                          ActPars(
+                            Expr_term(
+                              AddopTermList_term(
+                                Term_f(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    Factor_Designator(
+                                      Designator_elem(
+                                        DesignatorName(
+                                         niz
+                                        ) [DesignatorName]
+                                        Expr_term(
+                                          AddopTermList_term(
+                                            Term_f(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                Factor_Num(
+                                                 2
+                                                ) [Factor_Num]
+                                              ) [Factor]
+                                            ) [Term_f]
+                                          ) [AddopTermList_term]
+                                        ) [Expr_term]
+                                      ) [Designator_elem]
+                                    ) [Factor_Designator]
+                                  ) [Factor]
+                                ) [Term_f]
+                              ) [AddopTermList_term]
+                            ) [Expr_term]
+                          ) [ActPars]
+                          ActParsAnother_list(
+                            ActPars(
+                              Expr_term(
+                                AddopTermList_term(
+                                  Term_f(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      Factor_Num(
+                                       2
+                                      ) [Factor_Num]
+                                    ) [Factor]
+                                  ) [Term_f]
+                                ) [AddopTermList_term]
+                              ) [Expr_term]
+                            ) [ActPars]
+                            ActParsAnother_e(
+                            ) [ActParsAnother_e]
+                          ) [ActParsAnother_list]
+                        ) [ActParsList_A]
+                      ) [Factor_FuncCall]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+              NumberList_e(
+              ) [NumberList_e]
+            ) [Statement_PRINT]
+          ) [StatementList_list]
+          Statement_PRINT(
+            Expr_q(
+              Condition_c(
+                CondTerm_c(
+                  CondFact_simple(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_FuncCall(
+                            Designator_simple(
+                             verify
+                            ) [Designator_simple]
+                            ActParsList_e(
+                              ActParsListDodatno(
+                              ) [ActParsListDodatno]
+                            ) [ActParsList_e]
+                          ) [Factor_FuncCall]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [CondFact_simple]
+                ) [CondTerm_c]
+              ) [Condition_c]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Char(
+                       t
+                      ) [Factor_Char]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+              TernarySeparate(
+              ) [TernarySeparate]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Char(
+                       f
+                      ) [Factor_Char]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [Expr_q]
+            NumberList_e(
+            ) [NumberList_e]
+          ) [Statement_PRINT]
+        ) [StatementList_list]
+        Statement_FOR(
+          ForStart(
+          ) [ForStart]
+          DesignatorStatementList_d(
+            DesignatorOperation_EQ(
+              Designator_simple(
+               i
+              ) [Designator_simple]
+              Assignop(
+              ) [Assignop]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       0
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [DesignatorOperation_EQ]
+          ) [DesignatorStatementList_d]
+          CondStart(
+          ) [CondStart]
+          ConditionList_c(
+            Condition_c(
+              CondTerm_c(
+                CondFact_rel(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           i
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                  Relop_5(
+                  ) [Relop_5]
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         10
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [CondFact_rel]
+              ) [CondTerm_c]
+            ) [Condition_c]
+          ) [ConditionList_c]
+          EndCond(
+          ) [EndCond]
+          DesignatorStatementList_d(
+            DesignatorOperation_INC(
+              Designator_simple(
+               i
+              ) [Designator_simple]
+            ) [DesignatorOperation_INC]
+          ) [DesignatorStatementList_d]
+          EndSt(
+          ) [EndSt]
+          Statement_CURLY(
+            StatementList_list(
+              StatementList_list(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_SWITCH(
+                  SwitchStart(
+                  ) [SwitchStart]
+                  Expr_term(
+                    AddopTermList_list(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Designator(
+                              Designator_simple(
+                               i
+                              ) [Designator_simple]
+                            ) [Factor_Designator]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                      Addop_1(
+                      ) [Addop_1]
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Num(
+                           1
+                          ) [Factor_Num]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_list]
+                  ) [Expr_term]
+                  ExprEnd(
+                  ) [ExprEnd]
+                  CaseList_case(
+                    CaseListAnother_case(
+                      CaseListAnother_case(
+                        CaseListAnother_case(
+                          CaseListAnother_case(
+                            CaseListAnother_case(
+                              CaseListAnother_e(
+                              ) [CaseListAnother_e]
+                             1
+                              CaseStart(
+                              ) [CaseStart]
+                              StatementList_list(
+                                StatementList_list(
+                                  StatementList_e(
+                                  ) [StatementList_e]
+                                  Statement_PRINT(
+                                    Expr_term(
+                                      AddopTermList_term(
+                                        Term_f(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            Factor_Num(
+                                             1
+                                            ) [Factor_Num]
+                                          ) [Factor]
+                                        ) [Term_f]
+                                      ) [AddopTermList_term]
+                                    ) [Expr_term]
+                                    NumberList_e(
+                                    ) [NumberList_e]
+                                  ) [Statement_PRINT]
+                                ) [StatementList_list]
+                                Statement_BREAK(
+                                ) [Statement_BREAK]
+                              ) [StatementList_list]
+                            ) [CaseListAnother_case]
+                           3
+                            CaseStart(
+                            ) [CaseStart]
+                            StatementList_list(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         3
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                            ) [StatementList_list]
+                          ) [CaseListAnother_case]
+                         2
+                          CaseStart(
+                          ) [CaseStart]
+                          StatementList_list(
+                            StatementList_list(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         2
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                            ) [StatementList_list]
+                            Statement_BREAK(
+                            ) [Statement_BREAK]
+                          ) [StatementList_list]
+                        ) [CaseListAnother_case]
+                       5
+                        CaseStart(
+                        ) [CaseStart]
+                        StatementList_list(
+                          StatementList_list(
+                            StatementList_list(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         5
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                            ) [StatementList_list]
+                            Statement_Designator(
+                              DesignatorOperation_EQ(
+                                Designator_simple(
+                                 i
+                                ) [Designator_simple]
+                                Assignop(
+                                ) [Assignop]
+                                Expr_term(
+                                  AddopTermList_list(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_Designator(
+                                            Designator_simple(
+                                             i
+                                            ) [Designator_simple]
+                                          ) [Factor_Designator]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                    Addop_1(
+                                    ) [Addop_1]
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         2
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_list]
+                                ) [Expr_term]
+                              ) [DesignatorOperation_EQ]
+                            ) [Statement_Designator]
+                          ) [StatementList_list]
+                          Statement_CONT(
+                          ) [Statement_CONT]
+                        ) [StatementList_list]
+                      ) [CaseListAnother_case]
+                     6
+                      CaseStart(
+                      ) [CaseStart]
+                      StatementList_list(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        Statement_PRINT(
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   6
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                          NumberList_e(
+                          ) [NumberList_e]
+                        ) [Statement_PRINT]
+                      ) [StatementList_list]
+                    ) [CaseListAnother_case]
+                   9
+                    CaseStart(
+                    ) [CaseStart]
+                    StatementList_list(
+                      StatementList_e(
+                      ) [StatementList_e]
+                      Statement_PRINT(
+                        Expr_term(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Num(
+                                 9
+                                ) [Factor_Num]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [Expr_term]
+                        NumberList_e(
+                        ) [NumberList_e]
+                      ) [Statement_PRINT]
+                    ) [StatementList_list]
+                  ) [CaseList_case]
+                ) [Statement_SWITCH]
+              ) [StatementList_list]
+              Statement_PRINT(
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           eol
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+                NumberList_e(
+                ) [NumberList_e]
+              ) [Statement_PRINT]
+            ) [StatementList_list]
+          ) [Statement_CURLY]
+        ) [Statement_FOR]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  23:18:21,413 - =====================================================================
+INFO  23:18:21,421 - =====================================================================
+INFO  23:18:21,423 - Parsiranje uspesno zavrseno!

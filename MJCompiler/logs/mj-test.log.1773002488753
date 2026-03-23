@@ -1,0 +1,166 @@
+INFO  21:38:53,192 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:38:53,210 - #2 program
+INFO  21:38:53,210 - #47 TestNizovaIF
+INFO  21:38:53,210 - #3 {
+INFO  21:38:53,211 - #12 void
+INFO  21:38:53,211 - #47 main
+INFO  21:38:53,211 - #13 (
+INFO  21:38:53,211 - #14 )
+INFO  21:38:53,212 - #47 int
+INFO  21:38:53,212 - #47 a
+INFO  21:38:53,212 - #7 ;
+INFO  21:38:53,212 - #3 {
+INFO  21:38:53,213 - #22 for
+INFO  21:38:53,213 - #13 (
+INFO  21:38:53,213 - #47 a
+INFO  21:38:53,213 - #6 =
+INFO  21:38:53,213 - #45 0
+INFO  21:38:53,214 - #7 ;
+INFO  21:38:53,216 - #47 a
+INFO  21:38:53,216 - #30 <
+INFO  21:38:53,216 - #45 2
+INFO  21:38:53,216 - #7 ;
+INFO  21:38:53,216 - #47 a
+INFO  21:38:53,217 - #24 ++
+INFO  21:38:53,217 - #14 )
+INFO  21:38:53,217 - #3 {
+INFO  21:38:53,217 - #20 print
+INFO  21:38:53,217 - #13 (
+INFO  21:38:53,217 - #47 a
+INFO  21:38:53,217 - #14 )
+INFO  21:38:53,219 - #7 ;
+INFO  21:38:53,219 - #4 }
+INFO  21:38:53,219 - #4 }
+INFO  21:38:53,219 - #4 }
+INFO  21:38:53,220 - Program(
+  ProgramName(
+   TestNizovaIF
+  ) [ProgramName]
+  ConVarEnumList_e(
+  ) [ConVarEnumList_e]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_list(
+        VarDeclListTwo_e(
+        ) [VarDeclListTwo_e]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_i(
+           a
+          ) [VarDecl_i]
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+        ) [VarDeclList]
+      ) [VarDeclListTwo_list]
+      StatementList_list(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_FOR(
+          ForStart(
+          ) [ForStart]
+          DesignatorStatementList_d(
+            DesignatorOperation_EQ(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+              Assignop(
+              ) [Assignop]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       0
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [DesignatorOperation_EQ]
+          ) [DesignatorStatementList_d]
+          CondStart(
+          ) [CondStart]
+          ConditionList_c(
+            Condition_c(
+              CondTerm_c(
+                CondFact_rel(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                  Relop_5(
+                  ) [Relop_5]
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         2
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [CondFact_rel]
+              ) [CondTerm_c]
+            ) [Condition_c]
+          ) [ConditionList_c]
+          DesignatorStatementList_d(
+            DesignatorOperation_INC(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+            ) [DesignatorOperation_INC]
+          ) [DesignatorStatementList_d]
+          Statement_CURLY(
+            StatementList_list(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_PRINT(
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+                NumberList_e(
+                ) [NumberList_e]
+              ) [Statement_PRINT]
+            ) [StatementList_list]
+          ) [Statement_CURLY]
+        ) [Statement_FOR]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  21:38:53,220 - =====================================================================
+INFO  21:38:53,227 - =====================================================================

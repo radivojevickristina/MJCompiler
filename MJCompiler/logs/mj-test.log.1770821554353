@@ -1,0 +1,87 @@
+INFO  15:52:27,423 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:52:27,448 - #2 program
+INFO  15:52:27,448 - #47 Keske
+INFO  15:52:27,448 - #3 {
+INFO  15:52:27,448 - #12 void
+INFO  15:52:27,449 - #47 main
+INFO  15:52:27,449 - #13 (
+INFO  15:52:27,449 - #14 )
+INFO  15:52:27,450 - #3 {
+INFO  15:52:27,450 - #47 a
+INFO  15:52:27,450 - #24 ++
+INFO  15:52:27,450 - #7 ;
+INFO  15:52:27,452 - #47 b
+INFO  15:52:27,452 - #6 =
+INFO  15:52:27,452 - #45 3
+INFO  15:52:27,453 - #7 ;
+INFO  15:52:27,453 - #4 }
+INFO  15:52:27,453 - #4 }
+INFO  15:52:27,455 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_e(
+  ) [ConVarEnumList_e]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_Designator(
+            DesignatorStatement_d(
+              Designator(
+                DesignatorArrayNameDerived1(
+                 a
+                ) [DesignatorArrayNameDerived1]
+                DesignatorMore_e(
+                ) [DesignatorMore_e]
+              ) [Designator]
+              DesignatorOperation_INC(
+              ) [DesignatorOperation_INC]
+            ) [DesignatorStatement_d]
+          ) [Statement_Designator]
+        ) [StatementList_list]
+        Statement_Designator(
+          DesignatorStatement_d(
+            Designator(
+              DesignatorArrayNameDerived1(
+               b
+              ) [DesignatorArrayNameDerived1]
+              DesignatorMore_e(
+              ) [DesignatorMore_e]
+            ) [Designator]
+            DesignatorOperation_EQ(
+              Assignop(
+              ) [Assignop]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       3
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [DesignatorOperation_EQ]
+          ) [DesignatorStatement_d]
+        ) [Statement_Designator]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  15:52:27,456 - =====================================================================
+INFO  15:52:27,456 - Parsiranje uspesno zavrseno!

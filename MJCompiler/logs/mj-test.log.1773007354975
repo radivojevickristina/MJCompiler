@@ -1,0 +1,833 @@
+INFO  22:59:09,308 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test.mj
+INFO  22:59:09,325 - #2 program
+INFO  22:59:09,325 - #47 SwitchTest
+INFO  22:59:09,325 - #47 int
+INFO  22:59:09,325 - #47 a
+INFO  22:59:09,326 - #8 ,
+INFO  22:59:09,326 - #47 b
+INFO  22:59:09,326 - #7 ;
+INFO  22:59:09,326 - #3 {
+INFO  22:59:09,326 - #12 void
+INFO  22:59:09,326 - #47 main
+INFO  22:59:09,326 - #13 (
+INFO  22:59:09,326 - #14 )
+INFO  22:59:09,327 - #3 {
+INFO  22:59:09,327 - #47 a
+INFO  22:59:09,327 - #6 =
+INFO  22:59:09,327 - #45 1
+INFO  22:59:09,328 - #7 ;
+INFO  22:59:09,328 - #21 switch
+INFO  22:59:09,328 - #13 (
+INFO  22:59:09,330 - #47 a
+INFO  22:59:09,330 - #14 )
+INFO  22:59:09,330 - #3 {
+INFO  22:59:09,330 - #23 case
+INFO  22:59:09,331 - #45 1
+INFO  22:59:09,331 - #38 :
+INFO  22:59:09,331 - #20 print
+INFO  22:59:09,331 - #13 (
+INFO  22:59:09,331 - #45 10
+INFO  22:59:09,331 - #14 )
+INFO  22:59:09,331 - #7 ;
+INFO  22:59:09,331 - #16 break
+INFO  22:59:09,331 - #7 ;
+INFO  22:59:09,331 - #23 case
+INFO  22:59:09,331 - #45 2
+INFO  22:59:09,332 - #38 :
+INFO  22:59:09,332 - #20 print
+INFO  22:59:09,332 - #13 (
+INFO  22:59:09,332 - #45 20
+INFO  22:59:09,332 - #14 )
+INFO  22:59:09,332 - #7 ;
+INFO  22:59:09,332 - #16 break
+INFO  22:59:09,332 - #7 ;
+INFO  22:59:09,332 - #4 }
+INFO  22:59:09,332 - #47 a
+INFO  22:59:09,332 - #6 =
+INFO  22:59:09,332 - #45 2
+INFO  22:59:09,332 - #7 ;
+INFO  22:59:09,332 - #21 switch
+INFO  22:59:09,332 - #13 (
+INFO  22:59:09,332 - #47 a
+INFO  22:59:09,332 - #14 )
+INFO  22:59:09,332 - #3 {
+INFO  22:59:09,332 - #23 case
+INFO  22:59:09,332 - #45 1
+INFO  22:59:09,332 - #38 :
+INFO  22:59:09,332 - #20 print
+INFO  22:59:09,332 - #13 (
+INFO  22:59:09,332 - #45 1
+INFO  22:59:09,332 - #14 )
+INFO  22:59:09,332 - #7 ;
+INFO  22:59:09,332 - #23 case
+INFO  22:59:09,332 - #45 2
+INFO  22:59:09,332 - #38 :
+INFO  22:59:09,333 - #20 print
+INFO  22:59:09,333 - #13 (
+INFO  22:59:09,333 - #45 2
+INFO  22:59:09,333 - #14 )
+INFO  22:59:09,333 - #7 ;
+INFO  22:59:09,334 - #23 case
+INFO  22:59:09,334 - #45 3
+INFO  22:59:09,334 - #38 :
+INFO  22:59:09,334 - #20 print
+INFO  22:59:09,334 - #13 (
+INFO  22:59:09,334 - #45 3
+INFO  22:59:09,334 - #14 )
+INFO  22:59:09,334 - #7 ;
+INFO  22:59:09,334 - #16 break
+INFO  22:59:09,334 - #7 ;
+INFO  22:59:09,334 - #4 }
+INFO  22:59:09,334 - #47 a
+INFO  22:59:09,334 - #6 =
+INFO  22:59:09,334 - #45 1
+INFO  22:59:09,334 - #7 ;
+INFO  22:59:09,334 - #47 b
+INFO  22:59:09,334 - #6 =
+INFO  22:59:09,334 - #45 10
+INFO  22:59:09,334 - #7 ;
+INFO  22:59:09,334 - #21 switch
+INFO  22:59:09,334 - #13 (
+INFO  22:59:09,334 - #47 a
+INFO  22:59:09,334 - #14 )
+INFO  22:59:09,334 - #3 {
+INFO  22:59:09,334 - #23 case
+INFO  22:59:09,334 - #45 1
+INFO  22:59:09,334 - #38 :
+INFO  22:59:09,334 - #21 switch
+INFO  22:59:09,334 - #13 (
+INFO  22:59:09,334 - #47 b
+INFO  22:59:09,334 - #14 )
+INFO  22:59:09,334 - #3 {
+INFO  22:59:09,334 - #23 case
+INFO  22:59:09,334 - #45 10
+INFO  22:59:09,335 - #38 :
+INFO  22:59:09,335 - #20 print
+INFO  22:59:09,335 - #13 (
+INFO  22:59:09,335 - #45 100
+INFO  22:59:09,335 - #14 )
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #16 break
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #23 case
+INFO  22:59:09,335 - #45 20
+INFO  22:59:09,335 - #38 :
+INFO  22:59:09,335 - #20 print
+INFO  22:59:09,335 - #13 (
+INFO  22:59:09,335 - #45 200
+INFO  22:59:09,335 - #14 )
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #16 break
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #4 }
+INFO  22:59:09,335 - #20 print
+INFO  22:59:09,335 - #13 (
+INFO  22:59:09,335 - #45 1
+INFO  22:59:09,335 - #14 )
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #16 break
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #23 case
+INFO  22:59:09,335 - #45 2
+INFO  22:59:09,335 - #38 :
+INFO  22:59:09,335 - #20 print
+INFO  22:59:09,335 - #13 (
+INFO  22:59:09,335 - #45 2
+INFO  22:59:09,335 - #14 )
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #16 break
+INFO  22:59:09,335 - #7 ;
+INFO  22:59:09,335 - #4 }
+INFO  22:59:09,335 - #22 for
+INFO  22:59:09,336 - #13 (
+INFO  22:59:09,336 - #47 a
+INFO  22:59:09,336 - #6 =
+INFO  22:59:09,336 - #45 0
+INFO  22:59:09,336 - #7 ;
+INFO  22:59:09,336 - #47 a
+INFO  22:59:09,336 - #30 <
+INFO  22:59:09,336 - #45 3
+INFO  22:59:09,336 - #7 ;
+INFO  22:59:09,337 - #47 a
+INFO  22:59:09,337 - #24 ++
+INFO  22:59:09,337 - #14 )
+INFO  22:59:09,337 - #3 {
+INFO  22:59:09,337 - #21 switch
+INFO  22:59:09,337 - #13 (
+INFO  22:59:09,337 - #47 a
+INFO  22:59:09,337 - #14 )
+INFO  22:59:09,337 - #3 {
+INFO  22:59:09,337 - #23 case
+INFO  22:59:09,337 - #45 1
+INFO  22:59:09,337 - #38 :
+INFO  22:59:09,337 - #20 print
+INFO  22:59:09,337 - #13 (
+INFO  22:59:09,337 - #45 111
+INFO  22:59:09,337 - #14 )
+INFO  22:59:09,337 - #7 ;
+INFO  22:59:09,337 - #16 break
+INFO  22:59:09,337 - #7 ;
+INFO  22:59:09,337 - #4 }
+INFO  22:59:09,337 - #20 print
+INFO  22:59:09,337 - #13 (
+INFO  22:59:09,337 - #47 a
+INFO  22:59:09,337 - #14 )
+INFO  22:59:09,337 - #7 ;
+INFO  22:59:09,337 - #4 }
+INFO  22:59:09,337 - #4 }
+INFO  22:59:09,337 - #4 }
+INFO  22:59:09,340 - Program(
+  ProgramName(
+   SwitchTest
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_i(
+       a
+      ) [VarDecl_i]
+      VarDeclAnother_List(
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+        VarDecl_i(
+         b
+        ) [VarDecl_i]
+      ) [VarDeclAnother_List]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_list(
+            StatementList_list(
+              StatementList_list(
+                StatementList_list(
+                  StatementList_list(
+                    StatementList_list(
+                      StatementList_e(
+                      ) [StatementList_e]
+                      Statement_Designator(
+                        DesignatorOperation_EQ(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                          Assignop(
+                          ) [Assignop]
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   1
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                        ) [DesignatorOperation_EQ]
+                      ) [Statement_Designator]
+                    ) [StatementList_list]
+                    Statement_SWITCH(
+                      SwitchStart(
+                      ) [SwitchStart]
+                      Expr_term(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Designator(
+                                Designator_simple(
+                                 a
+                                ) [Designator_simple]
+                              ) [Factor_Designator]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [Expr_term]
+                      ExprEnd(
+                      ) [ExprEnd]
+                      CaseList_case(
+                        CaseListAnother_case(
+                          CaseListAnother_e(
+                          ) [CaseListAnother_e]
+                         1
+                          CaseStart(
+                          ) [CaseStart]
+                          StatementList_list(
+                            StatementList_list(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         10
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                            ) [StatementList_list]
+                            Statement_BREAK(
+                            ) [Statement_BREAK]
+                          ) [StatementList_list]
+                        ) [CaseListAnother_case]
+                       2
+                        CaseStart(
+                        ) [CaseStart]
+                        StatementList_list(
+                          StatementList_list(
+                            StatementList_e(
+                            ) [StatementList_e]
+                            Statement_PRINT(
+                              Expr_term(
+                                AddopTermList_term(
+                                  Term_f(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      Factor_Num(
+                                       20
+                                      ) [Factor_Num]
+                                    ) [Factor]
+                                  ) [Term_f]
+                                ) [AddopTermList_term]
+                              ) [Expr_term]
+                              NumberList_e(
+                              ) [NumberList_e]
+                            ) [Statement_PRINT]
+                          ) [StatementList_list]
+                          Statement_BREAK(
+                          ) [Statement_BREAK]
+                        ) [StatementList_list]
+                      ) [CaseList_case]
+                    ) [Statement_SWITCH]
+                  ) [StatementList_list]
+                  Statement_Designator(
+                    DesignatorOperation_EQ(
+                      Designator_simple(
+                       a
+                      ) [Designator_simple]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_term(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Num(
+                               2
+                              ) [Factor_Num]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [Expr_term]
+                    ) [DesignatorOperation_EQ]
+                  ) [Statement_Designator]
+                ) [StatementList_list]
+                Statement_SWITCH(
+                  SwitchStart(
+                  ) [SwitchStart]
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Designator(
+                            Designator_simple(
+                             a
+                            ) [Designator_simple]
+                          ) [Factor_Designator]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                  ExprEnd(
+                  ) [ExprEnd]
+                  CaseList_case(
+                    CaseListAnother_case(
+                      CaseListAnother_case(
+                        CaseListAnother_e(
+                        ) [CaseListAnother_e]
+                       1
+                        CaseStart(
+                        ) [CaseStart]
+                        StatementList_list(
+                          StatementList_e(
+                          ) [StatementList_e]
+                          Statement_PRINT(
+                            Expr_term(
+                              AddopTermList_term(
+                                Term_f(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    Factor_Num(
+                                     1
+                                    ) [Factor_Num]
+                                  ) [Factor]
+                                ) [Term_f]
+                              ) [AddopTermList_term]
+                            ) [Expr_term]
+                            NumberList_e(
+                            ) [NumberList_e]
+                          ) [Statement_PRINT]
+                        ) [StatementList_list]
+                      ) [CaseListAnother_case]
+                     2
+                      CaseStart(
+                      ) [CaseStart]
+                      StatementList_list(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        Statement_PRINT(
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   2
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                          NumberList_e(
+                          ) [NumberList_e]
+                        ) [Statement_PRINT]
+                      ) [StatementList_list]
+                    ) [CaseListAnother_case]
+                   3
+                    CaseStart(
+                    ) [CaseStart]
+                    StatementList_list(
+                      StatementList_list(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        Statement_PRINT(
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   3
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                          NumberList_e(
+                          ) [NumberList_e]
+                        ) [Statement_PRINT]
+                      ) [StatementList_list]
+                      Statement_BREAK(
+                      ) [Statement_BREAK]
+                    ) [StatementList_list]
+                  ) [CaseList_case]
+                ) [Statement_SWITCH]
+              ) [StatementList_list]
+              Statement_Designator(
+                DesignatorOperation_EQ(
+                  Designator_simple(
+                   a
+                  ) [Designator_simple]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Num(
+                           1
+                          ) [Factor_Num]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                ) [DesignatorOperation_EQ]
+              ) [Statement_Designator]
+            ) [StatementList_list]
+            Statement_Designator(
+              DesignatorOperation_EQ(
+                Designator_simple(
+                 b
+                ) [Designator_simple]
+                Assignop(
+                ) [Assignop]
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         10
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+              ) [DesignatorOperation_EQ]
+            ) [Statement_Designator]
+          ) [StatementList_list]
+          Statement_SWITCH(
+            SwitchStart(
+            ) [SwitchStart]
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Designator(
+                      Designator_simple(
+                       a
+                      ) [Designator_simple]
+                    ) [Factor_Designator]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+            ExprEnd(
+            ) [ExprEnd]
+            CaseList_case(
+              CaseListAnother_case(
+                CaseListAnother_e(
+                ) [CaseListAnother_e]
+               1
+                CaseStart(
+                ) [CaseStart]
+                StatementList_list(
+                  StatementList_list(
+                    StatementList_list(
+                      StatementList_e(
+                      ) [StatementList_e]
+                      Statement_SWITCH(
+                        SwitchStart(
+                        ) [SwitchStart]
+                        Expr_term(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Designator(
+                                  Designator_simple(
+                                   b
+                                  ) [Designator_simple]
+                                ) [Factor_Designator]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [Expr_term]
+                        ExprEnd(
+                        ) [ExprEnd]
+                        CaseList_case(
+                          CaseListAnother_case(
+                            CaseListAnother_e(
+                            ) [CaseListAnother_e]
+                           10
+                            CaseStart(
+                            ) [CaseStart]
+                            StatementList_list(
+                              StatementList_list(
+                                StatementList_e(
+                                ) [StatementList_e]
+                                Statement_PRINT(
+                                  Expr_term(
+                                    AddopTermList_term(
+                                      Term_f(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          Factor_Num(
+                                           100
+                                          ) [Factor_Num]
+                                        ) [Factor]
+                                      ) [Term_f]
+                                    ) [AddopTermList_term]
+                                  ) [Expr_term]
+                                  NumberList_e(
+                                  ) [NumberList_e]
+                                ) [Statement_PRINT]
+                              ) [StatementList_list]
+                              Statement_BREAK(
+                              ) [Statement_BREAK]
+                            ) [StatementList_list]
+                          ) [CaseListAnother_case]
+                         20
+                          CaseStart(
+                          ) [CaseStart]
+                          StatementList_list(
+                            StatementList_list(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              Statement_PRINT(
+                                Expr_term(
+                                  AddopTermList_term(
+                                    Term_f(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        Factor_Num(
+                                         200
+                                        ) [Factor_Num]
+                                      ) [Factor]
+                                    ) [Term_f]
+                                  ) [AddopTermList_term]
+                                ) [Expr_term]
+                                NumberList_e(
+                                ) [NumberList_e]
+                              ) [Statement_PRINT]
+                            ) [StatementList_list]
+                            Statement_BREAK(
+                            ) [Statement_BREAK]
+                          ) [StatementList_list]
+                        ) [CaseList_case]
+                      ) [Statement_SWITCH]
+                    ) [StatementList_list]
+                    Statement_PRINT(
+                      Expr_term(
+                        AddopTermList_term(
+                          Term_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              Factor_Num(
+                               1
+                              ) [Factor_Num]
+                            ) [Factor]
+                          ) [Term_f]
+                        ) [AddopTermList_term]
+                      ) [Expr_term]
+                      NumberList_e(
+                      ) [NumberList_e]
+                    ) [Statement_PRINT]
+                  ) [StatementList_list]
+                  Statement_BREAK(
+                  ) [Statement_BREAK]
+                ) [StatementList_list]
+              ) [CaseListAnother_case]
+             2
+              CaseStart(
+              ) [CaseStart]
+              StatementList_list(
+                StatementList_list(
+                  StatementList_e(
+                  ) [StatementList_e]
+                  Statement_PRINT(
+                    Expr_term(
+                      AddopTermList_term(
+                        Term_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            Factor_Num(
+                             2
+                            ) [Factor_Num]
+                          ) [Factor]
+                        ) [Term_f]
+                      ) [AddopTermList_term]
+                    ) [Expr_term]
+                    NumberList_e(
+                    ) [NumberList_e]
+                  ) [Statement_PRINT]
+                ) [StatementList_list]
+                Statement_BREAK(
+                ) [Statement_BREAK]
+              ) [StatementList_list]
+            ) [CaseList_case]
+          ) [Statement_SWITCH]
+        ) [StatementList_list]
+        Statement_FOR(
+          ForStart(
+          ) [ForStart]
+          DesignatorStatementList_d(
+            DesignatorOperation_EQ(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+              Assignop(
+              ) [Assignop]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       0
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [DesignatorOperation_EQ]
+          ) [DesignatorStatementList_d]
+          CondStart(
+          ) [CondStart]
+          ConditionList_c(
+            Condition_c(
+              CondTerm_c(
+                CondFact_rel(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                  Relop_5(
+                  ) [Relop_5]
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         3
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [CondFact_rel]
+              ) [CondTerm_c]
+            ) [Condition_c]
+          ) [ConditionList_c]
+          EndCond(
+          ) [EndCond]
+          DesignatorStatementList_d(
+            DesignatorOperation_INC(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+            ) [DesignatorOperation_INC]
+          ) [DesignatorStatementList_d]
+          Statement_CURLY(
+            StatementList_list(
+              StatementList_list(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_SWITCH(
+                  SwitchStart(
+                  ) [SwitchStart]
+                  Expr_term(
+                    AddopTermList_term(
+                      Term_f(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          Factor_Designator(
+                            Designator_simple(
+                             a
+                            ) [Designator_simple]
+                          ) [Factor_Designator]
+                        ) [Factor]
+                      ) [Term_f]
+                    ) [AddopTermList_term]
+                  ) [Expr_term]
+                  ExprEnd(
+                  ) [ExprEnd]
+                  CaseList_case(
+                    CaseListAnother_e(
+                    ) [CaseListAnother_e]
+                   1
+                    CaseStart(
+                    ) [CaseStart]
+                    StatementList_list(
+                      StatementList_list(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        Statement_PRINT(
+                          Expr_term(
+                            AddopTermList_term(
+                              Term_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  Factor_Num(
+                                   111
+                                  ) [Factor_Num]
+                                ) [Factor]
+                              ) [Term_f]
+                            ) [AddopTermList_term]
+                          ) [Expr_term]
+                          NumberList_e(
+                          ) [NumberList_e]
+                        ) [Statement_PRINT]
+                      ) [StatementList_list]
+                      Statement_BREAK(
+                      ) [Statement_BREAK]
+                    ) [StatementList_list]
+                  ) [CaseList_case]
+                ) [Statement_SWITCH]
+              ) [StatementList_list]
+              Statement_PRINT(
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Designator(
+                          Designator_simple(
+                           a
+                          ) [Designator_simple]
+                        ) [Factor_Designator]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+                NumberList_e(
+                ) [NumberList_e]
+              ) [Statement_PRINT]
+            ) [StatementList_list]
+          ) [Statement_CURLY]
+          EndSt(
+          ) [EndSt]
+        ) [Statement_FOR]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  22:59:09,340 - =====================================================================
+INFO  22:59:09,347 - =====================================================================
+INFO  22:59:09,351 - Parsiranje uspesno zavrseno!

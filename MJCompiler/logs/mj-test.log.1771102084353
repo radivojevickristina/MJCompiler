@@ -1,0 +1,143 @@
+INFO  21:42:57,578 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:42:57,600 - #2 program
+INFO  21:42:57,600 - #47 Keske
+INFO  21:42:57,601 - #5 const
+INFO  21:42:57,601 - #47 int
+INFO  21:42:57,601 - #47 ou
+INFO  21:42:57,602 - #6 =
+INFO  21:42:57,602 - #45 3
+INFO  21:42:57,602 - #8 ,
+INFO  21:42:57,602 - #47 pi
+INFO  21:42:57,603 - #6 =
+INFO  21:42:57,603 - #45 5
+INFO  21:42:57,603 - #7 ;
+INFO  21:42:57,603 - #5 const
+INFO  21:42:57,603 - #47 bool
+INFO  21:42:57,603 - #47 f
+INFO  21:42:57,603 - #6 =
+INFO  21:42:57,603 - #46 1
+INFO  21:42:57,603 - #7 ;
+INFO  21:42:57,603 - #47 char
+INFO  21:42:57,603 - #47 x
+INFO  21:42:57,604 - #8 ,
+INFO  21:42:57,604 - #47 y
+INFO  21:42:57,604 - #9 [
+INFO  21:42:57,604 - #10 ]
+INFO  21:42:57,604 - #7 ;
+INFO  21:42:57,604 - #11 enum
+INFO  21:42:57,604 - #47 kika
+INFO  21:42:57,604 - #3 {
+INFO  21:42:57,605 - #47 mika
+INFO  21:42:57,605 - #6 =
+INFO  21:42:57,605 - #45 2
+INFO  21:42:57,605 - #8 ,
+INFO  21:42:57,605 - #47 zika
+INFO  21:42:57,605 - #4 }
+INFO  21:42:57,605 - #3 {
+INFO  21:42:57,605 - #12 void
+INFO  21:42:57,606 - #47 main
+INFO  21:42:57,606 - #13 (
+INFO  21:42:57,606 - #14 )
+INFO  21:42:57,606 - #3 {
+INFO  21:42:57,607 - #4 }
+INFO  21:42:57,607 - #4 }
+INFO  21:42:57,609 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Enum(
+    ConVarEnumList_Var(
+      ConVarEnumList_Const(
+        ConVarEnumList_Const(
+          ConVarEnumList_e(
+          ) [ConVarEnumList_e]
+          ConstDeclList(
+            Type(
+             int
+            ) [Type]
+            ConstDecl(
+             ou
+              Constant_Number(
+               3
+              ) [Constant_Number]
+            ) [ConstDecl]
+            ConDeclAnother_List(
+              ConDeclAnother_e(
+              ) [ConDeclAnother_e]
+              ConstDecl(
+               pi
+                Constant_Number(
+                 5
+                ) [Constant_Number]
+              ) [ConstDecl]
+            ) [ConDeclAnother_List]
+          ) [ConstDeclList]
+        ) [ConVarEnumList_Const]
+        ConstDeclList(
+          Type(
+           bool
+          ) [Type]
+          ConstDecl(
+           f
+            Constant_Bool(
+             1
+            ) [Constant_Bool]
+          ) [ConstDecl]
+          ConDeclAnother_e(
+          ) [ConDeclAnother_e]
+        ) [ConstDeclList]
+      ) [ConVarEnumList_Const]
+      VarDeclList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_i(
+         x
+        ) [VarDecl_i]
+        VarDeclAnother_List(
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+          VarDecl_Square(
+           y
+          ) [VarDecl_Square]
+        ) [VarDeclAnother_List]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    EnumDecl(
+      EnumName(
+       kika
+      ) [EnumName]
+      ConstIdentAnother_List(
+        ConstIdentAnother_e(
+          ConstIdent_equal(
+           mika
+           2
+          ) [ConstIdent_equal]
+        ) [ConstIdentAnother_e]
+        ConstIdent_i(
+         zika
+        ) [ConstIdent_i]
+      ) [ConstIdentAnother_List]
+    ) [EnumDecl]
+  ) [ConVarEnumList_Enum]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  21:42:57,609 - =====================================================================
+INFO  21:42:57,612 - =====================================================================
+INFO  21:42:57,613 - Parsiranje uspesno zavrseno!

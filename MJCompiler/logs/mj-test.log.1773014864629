@@ -1,0 +1,209 @@
+INFO  01:07:25,526 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\test.mj
+INFO  01:07:25,543 - #2 program
+INFO  01:07:25,543 - #47 SwitchTest
+INFO  01:07:25,543 - #47 int
+INFO  01:07:25,543 - #47 a
+INFO  01:07:25,543 - #8 ,
+INFO  01:07:25,544 - #47 i
+INFO  01:07:25,544 - #7 ;
+INFO  01:07:25,544 - #47 char
+INFO  01:07:25,544 - #47 b
+INFO  01:07:25,544 - #7 ;
+INFO  01:07:25,544 - #3 {
+INFO  01:07:25,544 - #12 void
+INFO  01:07:25,544 - #47 main
+INFO  01:07:25,545 - #13 (
+INFO  01:07:25,545 - #14 )
+INFO  01:07:25,545 - #3 {
+INFO  01:07:25,545 - #47 a
+INFO  01:07:25,546 - #6 =
+INFO  01:07:25,546 - #47 kika
+INFO  01:07:25,546 - #13 (
+INFO  01:07:25,546 - #14 )
+INFO  01:07:25,547 - #7 ;
+INFO  01:07:25,547 - #4 }
+INFO  01:07:25,547 - #47 int
+INFO  01:07:25,548 - #47 kika
+INFO  01:07:25,548 - #13 (
+INFO  01:07:25,548 - #14 )
+INFO  01:07:25,548 - #3 {
+INFO  01:07:25,548 - #15 if
+INFO  01:07:25,548 - #13 (
+INFO  01:07:25,548 - #47 i
+INFO  01:07:25,548 - #29 >
+INFO  01:07:25,548 - #45 9
+INFO  01:07:25,549 - #14 )
+INFO  01:07:25,549 - #3 {
+INFO  01:07:25,549 - #18 return
+INFO  01:07:25,549 - #45 7
+INFO  01:07:25,549 - #7 ;
+INFO  01:07:25,549 - #4 }
+INFO  01:07:25,549 - #4 }
+INFO  01:07:25,550 - #4 }
+INFO  01:07:25,550 - Program(
+  ProgramName(
+   SwitchTest
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Var(
+      ConVarEnumList_e(
+      ) [ConVarEnumList_e]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_i(
+         a
+        ) [VarDecl_i]
+        VarDeclAnother_List(
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+          VarDecl_i(
+           i
+          ) [VarDecl_i]
+        ) [VarDeclAnother_List]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_i(
+       b
+      ) [VarDecl_i]
+      VarDeclAnother_e(
+      ) [VarDeclAnother_e]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_list(
+      MethodDeclList_e(
+      ) [MethodDeclList_e]
+      MethodDecl(
+        TypeVoid_Void(
+         main
+        ) [TypeVoid_Void]
+        FormList_e(
+        ) [FormList_e]
+        VarDeclListTwo_e(
+        ) [VarDeclListTwo_e]
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_Designator(
+            DesignatorOperation_EQ(
+              Designator_simple(
+               a
+              ) [Designator_simple]
+              Assignop(
+              ) [Assignop]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_FuncCall(
+                        Designator_simple(
+                         kika
+                        ) [Designator_simple]
+                        ActParsList_e(
+                          ActParsListDodatno(
+                          ) [ActParsListDodatno]
+                        ) [ActParsList_e]
+                      ) [Factor_FuncCall]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [DesignatorOperation_EQ]
+          ) [Statement_Designator]
+        ) [StatementList_list]
+      ) [MethodDecl]
+    ) [MethodDeclList_list]
+    MethodDecl(
+      TypeVoid_Type(
+        Type(
+         int
+        ) [Type]
+       kika
+      ) [TypeVoid_Type]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_IF(
+          IfStart(
+          ) [IfStart]
+          Condition_c(
+            CondTerm_c(
+              CondFact_rel(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Designator(
+                        Designator_simple(
+                         i
+                        ) [Designator_simple]
+                      ) [Factor_Designator]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+                Relop_3(
+                ) [Relop_3]
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       9
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [CondFact_rel]
+            ) [CondTerm_c]
+          ) [Condition_c]
+          Statement_CURLY(
+            StatementList_list(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_RET(
+                Expr_term(
+                  AddopTermList_term(
+                    Term_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        Factor_Num(
+                         7
+                        ) [Factor_Num]
+                      ) [Factor]
+                    ) [Term_f]
+                  ) [AddopTermList_term]
+                ) [Expr_term]
+              ) [Statement_RET]
+            ) [StatementList_list]
+          ) [Statement_CURLY]
+          StatementElse_e(
+          ) [StatementElse_e]
+        ) [Statement_IF]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  01:07:25,550 - =====================================================================
+INFO  01:07:25,558 - Korišćena lokalna promenljiva: a na liniji 8
+ERROR 01:07:25,558 - Pristup nedefinisanoj promenljivi: kika na liniji 8
+ERROR 01:07:25,558 - Poziv neadekvatne metode : noObj na liniji 8
+INFO  01:07:25,558 - Poziv funkcije : noObj na liniji 8
+ERROR 01:07:25,559 - Neadekvatna dodela vrednosti u promeniljivu: a na liniji 8
+INFO  01:07:25,559 - Korišćena lokalna promenljiva: i na liniji 13
+INFO  01:07:25,559 - =====================================================================
+ERROR 01:07:25,559 - Parsiranje NIJE uspesno zavrseno!

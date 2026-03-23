@@ -1,0 +1,50 @@
+INFO  16:00:40,594 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:00:40,618 - #2 program
+INFO  16:00:40,618 - #47 Keske
+INFO  16:00:40,618 - #3 {
+INFO  16:00:40,619 - #12 void
+INFO  16:00:40,619 - #47 main
+INFO  16:00:40,619 - #13 (
+INFO  16:00:40,619 - #14 )
+INFO  16:00:40,619 - #3 {
+INFO  16:00:40,620 - #47 a
+INFO  16:00:40,620 - #24 ++
+INFO  16:00:40,621 - #47 b
+ERROR 16:00:40,621 - 
+Sintaksna greska na liniji 4
+INFO  16:00:40,621 - #6 =
+INFO  16:00:40,621 - #45 3
+INFO  16:00:40,621 - #7 ;
+INFO  16:00:40,621 - #4 }
+INFO  16:00:40,621 - #4 }
+ERROR 16:00:40,623 - Oporavak od greske u DS. Linija: 13
+INFO  16:00:40,626 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_e(
+  ) [ConVarEnumList_e]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_Designator(
+          DesignatorStatement_error(
+          ) [DesignatorStatement_error]
+        ) [Statement_Designator]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  16:00:40,627 - =====================================================================
+ERROR 16:00:40,627 - Parsiranje NIJE uspesno zavrseno!

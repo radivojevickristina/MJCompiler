@@ -1,0 +1,169 @@
+INFO  16:19:42,906 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:19:42,930 - #2 program
+INFO  16:19:42,930 - #47 EnumTest
+INFO  16:19:42,930 - #11 enum
+INFO  16:19:42,930 - #47 Status
+INFO  16:19:42,931 - #3 {
+INFO  16:19:42,931 - #47 AKTIVAN
+INFO  16:19:42,931 - #8 ,
+INFO  16:19:42,931 - #47 PASIVAN
+INFO  16:19:42,931 - #8 ,
+INFO  16:19:42,931 - #47 ZABRANJEN
+INFO  16:19:42,931 - #6 =
+INFO  16:19:42,931 - #45 10
+INFO  16:19:42,931 - #8 ,
+INFO  16:19:42,931 - #47 CEKANJE
+INFO  16:19:42,931 - #4 }
+INFO  16:19:42,932 - #47 int
+INFO  16:19:42,932 - #47 x
+INFO  16:19:42,932 - #7 ;
+INFO  16:19:42,933 - #47 int
+INFO  16:19:42,933 - #47 y
+INFO  16:19:42,933 - #7 ;
+INFO  16:19:42,934 - #3 {
+INFO  16:19:42,934 - #12 void
+INFO  16:19:42,934 - #47 main
+INFO  16:19:42,934 - #13 (
+INFO  16:19:42,934 - #14 )
+INFO  16:19:42,934 - #3 {
+INFO  16:19:42,935 - #20 print
+INFO  16:19:42,935 - #13 (
+INFO  16:19:42,935 - #47 Status
+INFO  16:19:42,935 - #39 .
+INFO  16:19:42,936 - #47 AKTIVAN
+INFO  16:19:42,936 - #14 )
+INFO  16:19:42,938 - #7 ;
+INFO  16:19:42,938 - #20 print
+INFO  16:19:42,938 - #13 (
+INFO  16:19:42,938 - #45 1
+INFO  16:19:42,938 - #14 )
+INFO  16:19:42,938 - #7 ;
+INFO  16:19:42,938 - #4 }
+INFO  16:19:42,938 - #4 }
+INFO  16:19:42,941 - Program(
+  ProgramName(
+   EnumTest
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Var(
+      ConVarEnumList_Enum(
+        ConVarEnumList_e(
+        ) [ConVarEnumList_e]
+        EnumDecl(
+          EnumName(
+           Status
+          ) [EnumName]
+          ConstIdentAnother_List(
+            ConstIdentAnother_List(
+              ConstIdentAnother_List(
+                ConstIdentAnother_e(
+                  ConstIdent_i(
+                   AKTIVAN
+                  ) [ConstIdent_i]
+                ) [ConstIdentAnother_e]
+                ConstIdent_i(
+                 PASIVAN
+                ) [ConstIdent_i]
+              ) [ConstIdentAnother_List]
+              ConstIdent_equal(
+               ZABRANJEN
+               10
+              ) [ConstIdent_equal]
+            ) [ConstIdentAnother_List]
+            ConstIdent_i(
+             CEKANJE
+            ) [ConstIdent_i]
+          ) [ConstIdentAnother_List]
+        ) [EnumDecl]
+      ) [ConVarEnumList_Enum]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_i(
+         x
+        ) [VarDecl_i]
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_i(
+       y
+      ) [VarDecl_i]
+      VarDeclAnother_e(
+      ) [VarDeclAnother_e]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_PRINT(
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Designator(
+                      Designator_simple(
+                        DesignatorName(
+                         Status
+                        ) [DesignatorName]
+                        DesignatorMore_dot(
+                          DesignatorMore_e(
+                          ) [DesignatorMore_e]
+                          IorL_I(
+                           AKTIVAN
+                          ) [IorL_I]
+                        ) [DesignatorMore_dot]
+                      ) [Designator_simple]
+                    ) [Factor_Designator]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+            NumberList_e(
+            ) [NumberList_e]
+          ) [Statement_PRINT]
+        ) [StatementList_list]
+        Statement_PRINT(
+          Expr_term(
+            AddopTermList_term(
+              Term_f(
+                Factor(
+                  Unary_e(
+                  ) [Unary_e]
+                  Factor_Num(
+                   1
+                  ) [Factor_Num]
+                ) [Factor]
+              ) [Term_f]
+            ) [AddopTermList_term]
+          ) [Expr_term]
+          NumberList_e(
+          ) [NumberList_e]
+        ) [Statement_PRINT]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  16:19:42,942 - =====================================================================
+ERROR 16:19:42,946 - Greska: Simbol AKTIVAN nije nadjen na liniji 14
+INFO  16:19:42,947 - =====================================================================
+ERROR 16:19:42,947 - Parsiranje NIJE uspesno zavrseno!

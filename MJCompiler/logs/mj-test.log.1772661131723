@@ -1,0 +1,166 @@
+INFO  22:42:14,640 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  22:42:14,659 - #2 program
+INFO  22:42:14,659 - #47 Keske
+INFO  22:42:14,659 - #5 const
+INFO  22:42:14,659 - #47 int
+INFO  22:42:14,659 - #47 pi
+INFO  22:42:14,660 - #6 =
+INFO  22:42:14,660 - #45 3
+INFO  22:42:14,660 - #7 ;
+INFO  22:42:14,660 - #47 int
+INFO  22:42:14,661 - #47 x
+INFO  22:42:14,661 - #8 ,
+INFO  22:42:14,661 - #47 y
+INFO  22:42:14,661 - #9 [
+INFO  22:42:14,661 - #10 ]
+INFO  22:42:14,662 - #7 ;
+INFO  22:42:14,662 - #3 {
+INFO  22:42:14,662 - #12 void
+INFO  22:42:14,662 - #47 main
+INFO  22:42:14,662 - #13 (
+INFO  22:42:14,662 - #14 )
+INFO  22:42:14,663 - #47 int
+INFO  22:42:14,663 - #47 a
+INFO  22:42:14,663 - #8 ,
+INFO  22:42:14,663 - #47 b
+INFO  22:42:14,663 - #7 ;
+INFO  22:42:14,663 - #47 char
+INFO  22:42:14,663 - #47 c
+INFO  22:42:14,663 - #9 [
+INFO  22:42:14,663 - #10 ]
+INFO  22:42:14,664 - #7 ;
+INFO  22:42:14,664 - #3 {
+INFO  22:42:14,664 - #47 c
+INFO  22:42:14,664 - #9 [
+INFO  22:42:14,664 - #45 1
+INFO  22:42:14,664 - #10 ]
+INFO  22:42:14,666 - #6 =
+INFO  22:42:14,666 - #48 k
+INFO  22:42:14,666 - #7 ;
+INFO  22:42:14,667 - #4 }
+INFO  22:42:14,667 - #4 }
+INFO  22:42:14,669 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Const(
+      ConVarEnumList_e(
+      ) [ConVarEnumList_e]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          Constant_Number(
+           3
+          ) [Constant_Number]
+        ) [ConstDecl]
+        ConDeclAnother_e(
+        ) [ConDeclAnother_e]
+      ) [ConstDeclList]
+    ) [ConVarEnumList_Const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_i(
+       x
+      ) [VarDecl_i]
+      VarDeclAnother_List(
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+        VarDecl_Square(
+         y
+        ) [VarDecl_Square]
+      ) [VarDeclAnother_List]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_list(
+        VarDeclListTwo_list(
+          VarDeclListTwo_e(
+          ) [VarDeclListTwo_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_i(
+             a
+            ) [VarDecl_i]
+            VarDeclAnother_List(
+              VarDeclAnother_e(
+              ) [VarDeclAnother_e]
+              VarDecl_i(
+               b
+              ) [VarDecl_i]
+            ) [VarDeclAnother_List]
+          ) [VarDeclList]
+        ) [VarDeclListTwo_list]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_Square(
+           c
+          ) [VarDecl_Square]
+          VarDeclAnother_e(
+          ) [VarDeclAnother_e]
+        ) [VarDeclList]
+      ) [VarDeclListTwo_list]
+      StatementList_list(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_Designator(
+          DesignatorOperation_EQ(
+            Designator_elem(
+              DesignatorName(
+               c
+              ) [DesignatorName]
+              Expr_term(
+                AddopTermList_term(
+                  Term_f(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      Factor_Num(
+                       1
+                      ) [Factor_Num]
+                    ) [Factor]
+                  ) [Term_f]
+                ) [AddopTermList_term]
+              ) [Expr_term]
+            ) [Designator_elem]
+            Assignop(
+            ) [Assignop]
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Char(
+                     k
+                    ) [Factor_Char]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+          ) [DesignatorOperation_EQ]
+        ) [Statement_Designator]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  22:42:14,669 - =====================================================================
+INFO  22:42:14,673 - =====================================================================
+INFO  22:42:14,674 - Parsiranje uspesno zavrseno!

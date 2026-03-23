@@ -1,0 +1,72 @@
+INFO  20:29:48,330 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:29:48,353 - #2 program
+INFO  20:29:48,353 - #47 Keske
+INFO  20:29:48,353 - #5 const
+INFO  20:29:48,353 - #47 int
+INFO  20:29:48,353 - #47 ou
+INFO  20:29:48,353 - #6 =
+INFO  20:29:48,353 - #45 3
+INFO  20:29:48,353 - #8 ,
+INFO  20:29:48,354 - #47 ou
+INFO  20:29:48,354 - #6 =
+INFO  20:29:48,354 - #45 5
+INFO  20:29:48,354 - #7 ;
+INFO  20:29:48,354 - #3 {
+INFO  20:29:48,355 - #12 void
+INFO  20:29:48,355 - #47 main
+INFO  20:29:48,355 - #13 (
+INFO  20:29:48,356 - #14 )
+INFO  20:29:48,356 - #3 {
+INFO  20:29:48,356 - #4 }
+INFO  20:29:48,357 - #4 }
+INFO  20:29:48,358 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumList_Const(
+    ConVarEnumList_e(
+    ) [ConVarEnumList_e]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       ou
+        Constant_Number(
+         3
+        ) [Constant_Number]
+      ) [ConstDecl]
+      ConDeclAnother_List(
+        ConDeclAnother_e(
+        ) [ConDeclAnother_e]
+        ConstDecl(
+         ou
+          Constant_Number(
+           5
+          ) [Constant_Number]
+        ) [ConstDecl]
+      ) [ConDeclAnother_List]
+    ) [ConstDeclList]
+  ) [ConVarEnumList_Const]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+      ) [TypeVoid_Void]
+      MethodName(
+       main
+      ) [MethodName]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:29:48,360 - =====================================================================
+ERROR 20:29:48,363 - Dvostruka identifikacija tipa: ou na liniji 3
+INFO  20:29:48,363 - =====================================================================
+ERROR 20:29:48,363 - Parsiranje NIJE uspesno zavrseno!

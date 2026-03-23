@@ -1,0 +1,194 @@
+INFO  20:08:10,151 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:08:10,171 - #2 program
+INFO  20:08:10,172 - #47 EnumTest
+INFO  20:08:10,172 - #11 enum
+INFO  20:08:10,172 - #47 Status
+INFO  20:08:10,172 - #3 {
+INFO  20:08:10,172 - #47 AKTIVAN
+INFO  20:08:10,172 - #8 ,
+INFO  20:08:10,173 - #47 PASIVAN
+INFO  20:08:10,173 - #8 ,
+INFO  20:08:10,173 - #47 ZABRANJEN
+INFO  20:08:10,173 - #6 =
+INFO  20:08:10,173 - #45 10
+INFO  20:08:10,173 - #8 ,
+INFO  20:08:10,173 - #47 CEKANJE
+INFO  20:08:10,173 - #4 }
+INFO  20:08:10,173 - #47 int
+INFO  20:08:10,174 - #47 x
+INFO  20:08:10,174 - #9 [
+INFO  20:08:10,174 - #10 ]
+INFO  20:08:10,174 - #7 ;
+INFO  20:08:10,175 - #47 int
+INFO  20:08:10,182 - #47 y
+INFO  20:08:10,182 - #7 ;
+INFO  20:08:10,182 - #3 {
+INFO  20:08:10,182 - #12 void
+INFO  20:08:10,183 - #47 main
+INFO  20:08:10,183 - #13 (
+INFO  20:08:10,183 - #14 )
+INFO  20:08:10,183 - #3 {
+INFO  20:08:10,183 - #20 print
+INFO  20:08:10,183 - #13 (
+INFO  20:08:10,183 - #47 Status
+INFO  20:08:10,185 - #39 .
+INFO  20:08:10,185 - #47 AKTIVAN
+INFO  20:08:10,185 - #14 )
+INFO  20:08:10,186 - #7 ;
+INFO  20:08:10,186 - #20 print
+INFO  20:08:10,186 - #13 (
+INFO  20:08:10,186 - #47 x
+INFO  20:08:10,186 - #9 [
+INFO  20:08:10,187 - #48 a
+INFO  20:08:10,187 - #10 ]
+INFO  20:08:10,187 - #14 )
+INFO  20:08:10,187 - #7 ;
+INFO  20:08:10,187 - #4 }
+INFO  20:08:10,187 - #4 }
+INFO  20:08:10,193 - Program(
+  ProgramName(
+   EnumTest
+  ) [ProgramName]
+  ConVarEnumList_Var(
+    ConVarEnumList_Var(
+      ConVarEnumList_Enum(
+        ConVarEnumList_e(
+        ) [ConVarEnumList_e]
+        EnumDecl(
+          EnumName(
+           Status
+          ) [EnumName]
+          ConstIdentAnother_List(
+            ConstIdentAnother_List(
+              ConstIdentAnother_List(
+                ConstIdentAnother_e(
+                  ConstIdent_i(
+                   AKTIVAN
+                  ) [ConstIdent_i]
+                ) [ConstIdentAnother_e]
+                ConstIdent_i(
+                 PASIVAN
+                ) [ConstIdent_i]
+              ) [ConstIdentAnother_List]
+              ConstIdent_equal(
+               ZABRANJEN
+               10
+              ) [ConstIdent_equal]
+            ) [ConstIdentAnother_List]
+            ConstIdent_i(
+             CEKANJE
+            ) [ConstIdent_i]
+          ) [ConstIdentAnother_List]
+        ) [EnumDecl]
+      ) [ConVarEnumList_Enum]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_Square(
+         x
+        ) [VarDecl_Square]
+        VarDeclAnother_e(
+        ) [VarDeclAnother_e]
+      ) [VarDeclList]
+    ) [ConVarEnumList_Var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_i(
+       y
+      ) [VarDecl_i]
+      VarDeclAnother_e(
+      ) [VarDeclAnother_e]
+    ) [VarDeclList]
+  ) [ConVarEnumList_Var]
+  MethodDeclList_list(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      TypeVoid_Void(
+       main
+      ) [TypeVoid_Void]
+      FormList_e(
+      ) [FormList_e]
+      VarDeclListTwo_e(
+      ) [VarDeclListTwo_e]
+      StatementList_list(
+        StatementList_list(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_PRINT(
+            Expr_term(
+              AddopTermList_term(
+                Term_f(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    Factor_Designator(
+                      Designator_simple(
+                        DesignatorName(
+                         Status
+                        ) [DesignatorName]
+                        DesignatorMore_dot(
+                          DesignatorMore_e(
+                          ) [DesignatorMore_e]
+                          IorL_I(
+                           AKTIVAN
+                          ) [IorL_I]
+                        ) [DesignatorMore_dot]
+                      ) [Designator_simple]
+                    ) [Factor_Designator]
+                  ) [Factor]
+                ) [Term_f]
+              ) [AddopTermList_term]
+            ) [Expr_term]
+            NumberList_e(
+            ) [NumberList_e]
+          ) [Statement_PRINT]
+        ) [StatementList_list]
+        Statement_PRINT(
+          Expr_term(
+            AddopTermList_term(
+              Term_f(
+                Factor(
+                  Unary_e(
+                  ) [Unary_e]
+                  Factor_Designator(
+                    Designator_simple(
+                      DesignatorName(
+                       x
+                      ) [DesignatorName]
+                      DesignatorMore_arr(
+                        DesignatorMore_e(
+                        ) [DesignatorMore_e]
+                        Expr_term(
+                          AddopTermList_term(
+                            Term_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                Factor_Char(
+                                 a
+                                ) [Factor_Char]
+                              ) [Factor]
+                            ) [Term_f]
+                          ) [AddopTermList_term]
+                        ) [Expr_term]
+                      ) [DesignatorMore_arr]
+                    ) [Designator_simple]
+                  ) [Factor_Designator]
+                ) [Factor]
+              ) [Term_f]
+            ) [AddopTermList_term]
+          ) [Expr_term]
+          NumberList_e(
+          ) [NumberList_e]
+        ) [Statement_PRINT]
+      ) [StatementList_list]
+    ) [MethodDecl]
+  ) [MethodDeclList_list]
+) [Program]
+INFO  20:08:10,193 - =====================================================================
+INFO  20:08:10,197 - =====================================================================
+INFO  20:08:10,198 - Parsiranje uspesno zavrseno!
