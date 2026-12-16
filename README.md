@@ -1,48 +1,31 @@
 # MicroJava Compiler
 
-A compiler for **MicroJava**, a simplified subset of Java. It translates MicroJava source code into bytecode for the MicroJava virtual machine. The project implements every compiler phase: lexical analysis, parsing, AST construction, semantic analysis, and code generation.
+A compiler for MicroJava, a small language similar to Java. It reads a MicroJava program and produces bytecode, which then runs on the MicroJava virtual machine.
 
-Built for the *Compiler Construction 1* course at the University of Belgrade, School of Electrical Engineering.
+I made it for the Compiler Construction 1 course at the University of Belgrade, School of Electrical Engineering. It goes through all the main steps of a compiler:
 
-## Compiler pipeline
+1. **Lexical analysis**: splits the source code into tokens (JFlex, `spec/mjlexer.flex`).
+2. **Parsing**: checks the grammar and builds a syntax tree (Java CUP, `spec/mjparser.cup`).
+3. **Semantic analysis**: checks types, declarations and scopes using a symbol table (`SemAnalyzer.java`).
+4. **Code generation**: produces bytecode for the MicroJava VM (`CodeGenerator.java`).
 
-```text
- program.mj
-     │
-     ▼
- Lexer (JFlex)            spec/mjlexer.flex
-     │  tokens
-     ▼
- Parser (Java CUP)        spec/mjparser.cup → AST classes
-     │  abstract syntax tree
-     ▼
- Semantic analysis        SemAnalyzer.java  (symbol table, type checking)
-     │  decorated AST
-     ▼
- Code generation          CodeGenerator.java
-     │
-     ▼
- program.obj  ──► MicroJava VM (mj-runtime)
-```
+## What the language supports
 
-## Supported language features
+- constants and global variables of type `int`, `char` and `bool`
+- enums
+- arrays and `.length`
+- methods with parameters and return values
+- `if` / `else`, `for`, `break`, `continue`, `return`
+- `read` and `print`
 
-- Global constants (`int`, `char`, `bool`) and variables
-- Enumerations, with explicit or implicit values
-- Arrays and `.length`
-- Methods with parameters and return values
-- Arithmetic, relational, and logical expressions
-- `if/else`, `for`, `break`, `continue`, `return`
-- `read` and `print` built-ins
-- Error reporting with line numbers for syntax and semantic errors
+If there are errors, the compiler reports them with the line number.
 
-Example input:
+Example program:
 
 ```java
 program Demo
 
-const int tableSize = 10;
-enum Color { RED, GREEN }
+const int size = 10;
 int arr[];
 
 {
@@ -51,7 +34,7 @@ int arr[];
     void main()
     int i;
     {
-        arr = new int[tableSize];
+        arr = new int[size];
         for (i = 0; i < arr.length; i++)
             arr[i] = add(i, i);
         print(arr[3]);
@@ -59,58 +42,128 @@ int arr[];
 }
 ```
 
-## Tech stack
+## Technologies
 
-- **Java**: semantic analysis, code generation, compiler driver
-- **JFlex**: lexer generator
-- **Java CUP**: LALR parser generator, with AST generation
-- **Symbol table and MicroJava runtime libraries**: provided by the course (`lib/`)
-- **Apache Ant**: build
+- Java
+- JFlex (lexer generator)
+- Java CUP (parser generator)
+- symbol table and MicroJava runtime libraries provided by the course (in `lib/`)
+- Apache Ant (optional)
 
 ## Project structure
 
 ```text
-├── spec/
-│   ├── mjlexer.flex             # Lexer specification
-│   ├── mjparser.cup             # Grammar
-│   └── mjparser_astbuild.cup    # Grammar with AST node generation
-├── src/rs/ac/bg/etf/pp1/
-│   ├── SemAnalyzer.java         # Semantic analysis
-│   ├── CodeGenerator.java       # Bytecode generation
-│   └── ast/                     # Generated AST classes
-├── test/
-│   ├── rs/ac/bg/etf/pp1/Compiler.java   # Entry point
-│   └── *.mj                     # Test programs
-├── lib/                         # JFlex, CUP, symbol table, MJ runtime, log4j
-└── build.xml
+spec/
+  mjlexer.flex              lexer rules
+  mjparser.cup              grammar
+  mjparser_astbuild.cup     grammar that also generates the syntax tree classes
+src/rs/ac/bg/etf/pp1/
+  SemAnalyzer.java          semantic analysis
+  CodeGenerator.java        code generation
+  ast/                      syntax tree classes (generated)
+test/
+  rs/ac/bg/etf/pp1/Compiler.java   the program that runs the compiler
+  program.mj                input program
+  inputs.txt                input for read() when the program runs
+  test*.mj                  other test programs
+lib/                        JFlex, CUP, log4j, symbol table, MJ runtime
+config/log4j.xml            logging settings
+build.xml                   Ant build file
 ```
 
-## Build and run
+## How to run it
 
-Prerequisites: JDK 8+ and Apache Ant. The project can also be opened in Eclipse.
+The compiler always compiles `test/program.mj` and writes the result to `test/program.obj`. To compile a different program, copy it into `test/program.mj`.
+
+### Step 1: Install Java
+
+Install a JDK, version 8 or newer (tested with 17), for example from https://adoptium.net. Check with:
 
 ```bash
-ant compile        # generate lexer and parser, then compile the sources
+java -version
+javac -version
 ```
 
-To compile a MicroJava program, run `rs.ac.bg.etf.pp1.Compiler`. It reads `test/program.mj` and writes `test/program.obj`.
-
-To disassemble and run the generated object file:
+### Step 2: Download the project
 
 ```bash
-ant disasm         # print the generated bytecode
-ant runObj         # run the program on the MicroJava VM
+git clone https://github.com/radivojevickristina/MJCompiler.git
+cd MJCompiler
 ```
 
-> ⚠️ The `delete` target in `build.xml` removes previously generated lexer and parser sources before regenerating them.
+### Step 3: Compile the compiler
+
+This step uses only `javac`, so you don't need Ant or Eclipse. The lexer and parser are already generated in `src/`.
+
+PowerShell (Windows):
+
+```powershell
+javac -encoding UTF-8 -cp "lib/*" -d out (Get-ChildItem -Recurse src, test -Filter *.java).FullName
+```
+
+Linux / macOS / Git Bash:
+
+```bash
+javac -encoding UTF-8 -cp "lib/*" -d out $(find src test -name "*.java")
+```
+
+This creates an `out` folder with the compiled classes.
+
+### Step 4: Compile a MicroJava program
+
+Windows:
+
+```powershell
+java -cp "out;config;lib/*" rs.ac.bg.etf.pp1.Compiler
+```
+
+Linux / macOS (use `:` instead of `;`):
+
+```bash
+java -cp "out:config:lib/*" rs.ac.bg.etf.pp1.Compiler
+```
+
+The compiler prints the syntax tree and the symbol table. If there are no errors, it creates `test/program.obj`. The `config` folder must be on the classpath, because it contains the logging settings. The log is also saved in `logs/`.
+
+### Step 5: Run the compiled program
+
+```bash
+java -cp "lib/*" rs.etf.pp1.mj.runtime.Run test/program.obj < test/inputs.txt
+```
+
+In PowerShell, the `<` operator doesn't work. Use this instead:
+
+```powershell
+Get-Content test/inputs.txt | java -cp "lib/*" rs.etf.pp1.mj.runtime.Run test/program.obj
+```
+
+To see the generated bytecode:
+
+```bash
+java -cp "lib/*" rs.etf.pp1.mj.runtime.disasm test/program.obj
+```
+
+### Other ways to run it
+
+**Eclipse:** choose *File → Import → Existing Projects into Workspace* and select the project folder. Then right-click `test/rs/ac/bg/etf/pp1/Compiler.java` and choose *Run As → Java Application*.
+
+**Ant**, if it is installed:
+
+```bash
+ant compile    # generates the lexer and parser again from spec/ and compiles everything
+ant disasm     # shows the bytecode of test/program.obj
+ant runObj     # runs test/program.obj with input from test/inputs.txt
+```
+
+Note: `ant compile` first deletes the generated files in `src/` and then generates them again from `spec/`.
 
 ## What I learned
 
-- Writing grammars and fixing shift/reduce conflicts
-- Building and walking an AST with the Visitor pattern
-- Symbol table design, scopes, and type compatibility rules
-- Generating stack-based bytecode, including jumps and backpatching for control flow
+- how to write a grammar and fix conflicts in it
+- how to build a syntax tree and walk through it with the Visitor pattern
+- how a symbol table works, with scopes and type checks
+- how to generate stack-based bytecode, including jumps for `if` and loops
 
 ## Author
 
-**Kristina Radivojević** · [GitHub](https://github.com/radivojevickristina)
+Kristina Radivojević, https://github.com/radivojevickristina

@@ -1,6 +1,7 @@
 # Eclipse workspace and build output
 .metadata/
 bin/
+out/
 logs/
 *.class
 
