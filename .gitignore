@@ -1,0 +1,9 @@
+# Eclipse workspace and build output
+.metadata/
+bin/
+logs/
+*.class
+
+# IDE
+.idea/
+.vscode/

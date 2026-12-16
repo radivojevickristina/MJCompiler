@@ -1,80 +1,116 @@
-# MicroJava Compiler (MJCompiler)
+# MicroJava Compiler
 
-An academic compiler implementation for the **MicroJava** programming language. The project covers the main stages of compilation, from tokenization and parsing to semantic checking and bytecode generation.
+A compiler for **MicroJava**, a simplified subset of Java. It translates MicroJava source code into bytecode for the MicroJava virtual machine. The project implements every compiler phase: lexical analysis, parsing, AST construction, semantic analysis, and code generation.
 
-## Tech stack
-
-- **Java** — semantic analysis, code generation, and compiler integration
-- **JFlex** — lexical analyzer generation
-- **Java CUP** — parser generation and abstract syntax tree construction
-- **MicroJava runtime** — execution and disassembly of generated object code
-- **Apache Ant / Eclipse** — build workflow and development environment
+Built for the *Compiler Construction 1* course at the University of Belgrade, School of Electrical Engineering.
 
 ## Compiler pipeline
 
 ```text
-MicroJava source
-      |
-      v
-Lexical analysis (JFlex)
-      |
-      v
-Syntax analysis (CUP)
-      |
-      v
-Abstract syntax tree (AST)
-      |
-      v
-Semantic analysis
-      |
-      v
-Code generation
-      |
-      v
-MicroJava object code
+ program.mj
+     │
+     ▼
+ Lexer (JFlex)            spec/mjlexer.flex
+     │  tokens
+     ▼
+ Parser (Java CUP)        spec/mjparser.cup → AST classes
+     │  abstract syntax tree
+     ▼
+ Semantic analysis        SemAnalyzer.java  (symbol table, type checking)
+     │  decorated AST
+     ▼
+ Code generation          CodeGenerator.java
+     │
+     ▼
+ program.obj  ──► MicroJava VM (mj-runtime)
 ```
 
-## Main components
+## Supported language features
 
-- **Lexer specification:** `spec/mjlexer.flex`
-- **Parser specifications:** `spec/mjparser.cup` and `spec/mjparser_astbuild.cup`
-- **Semantic analysis:** `src/rs/ac/bg/etf/pp1/SemAnalyzer.java`
-- **Code generation:** `src/rs/ac/bg/etf/pp1/CodeGenerator.java`
-- **Compiler entry point:** `test/rs/ac/bg/etf/pp1/Compiler.java`
-- **Generated code:** Java lexer/parser and AST classes under `src/rs/ac/bg/etf/pp1/`
-- **Build automation:** `build.xml`
+- Global constants (`int`, `char`, `bool`) and variables
+- Enumerations, with explicit or implicit values
+- Arrays and `.length`
+- Methods with parameters and return values
+- Arithmetic, relational, and logical expressions
+- `if/else`, `for`, `break`, `continue`, `return`
+- `read` and `print` built-ins
+- Error reporting with line numbers for syntax and semantic errors
+
+Example input:
+
+```java
+program Demo
+
+const int tableSize = 10;
+enum Color { RED, GREEN }
+int arr[];
+
+{
+    int add(int x, int y) { return x + y; }
+
+    void main()
+    int i;
+    {
+        arr = new int[tableSize];
+        for (i = 0; i < arr.length; i++)
+            arr[i] = add(i, i);
+        print(arr[3]);
+    }
+}
+```
+
+## Tech stack
+
+- **Java**: semantic analysis, code generation, compiler driver
+- **JFlex**: lexer generator
+- **Java CUP**: LALR parser generator, with AST generation
+- **Symbol table and MicroJava runtime libraries**: provided by the course (`lib/`)
+- **Apache Ant**: build
+
+## Project structure
+
+```text
+├── spec/
+│   ├── mjlexer.flex             # Lexer specification
+│   ├── mjparser.cup             # Grammar
+│   └── mjparser_astbuild.cup    # Grammar with AST node generation
+├── src/rs/ac/bg/etf/pp1/
+│   ├── SemAnalyzer.java         # Semantic analysis
+│   ├── CodeGenerator.java       # Bytecode generation
+│   └── ast/                     # Generated AST classes
+├── test/
+│   ├── rs/ac/bg/etf/pp1/Compiler.java   # Entry point
+│   └── *.mj                     # Test programs
+├── lib/                         # JFlex, CUP, symbol table, MJ runtime, log4j
+└── build.xml
+```
 
 ## Build and run
 
-### Prerequisites
-
-- JDK compatible with the included academic compiler tools
-- Apache Ant or Eclipse with Java support
-- Required JARs referenced in `.classpath` and `build.xml`, including JFlex, CUP, Log4j, symbol table, and MicroJava runtime libraries
-
-> Some dependencies may be course-provided. Ensure the referenced `lib/` files are present before building.
-
-From the `MJCompiler` directory:
+Prerequisites: JDK 8+ and Apache Ant. The project can also be opened in Eclipse.
 
 ```bash
-ant compile
+ant compile        # generate lexer and parser, then compile the sources
 ```
 
-The Ant build regenerates lexer/parser sources and compiles the Java sources. **Important:** the `delete` target in `build.xml` removes generated source files; review it before running to avoid losing local modifications.
+To compile a MicroJava program, run `rs.ac.bg.etf.pp1.Compiler`. It reads `test/program.mj` and writes `test/program.obj`.
 
-For a prepared object file (`test/program.obj`), the build includes commands to disassemble and execute it:
+To disassemble and run the generated object file:
 
 ```bash
-ant disasm
-ant runObj
+ant disasm         # print the generated bytecode
+ant runObj         # run the program on the MicroJava VM
 ```
 
-The `runObj` target depends on a debug run. These commands require the runtime JAR and a valid compiled object file at the expected path. Compilation of a MicroJava source file is driven by the provided `Compiler` entry point, and can also be configured through Eclipse.
+> ⚠️ The `delete` target in `build.xml` removes previously generated lexer and parser sources before regenerating them.
 
 ## What I learned
 
-This project covers language grammars, tokenization, AST traversal, symbol/type checking, compile-time error reporting, and instruction generation. It demonstrates a deeper understanding of how source code is translated into executable instructions.
+- Writing grammars and fixing shift/reduce conflicts
+- Building and walking an AST with the Visitor pattern
+- Symbol table design, scopes, and type compatibility rules
+- Generating stack-based bytecode, including jumps and backpatching for control flow
 
-## Notes
+## Author
 
-The archive includes generated Java AST/parser files and Eclipse workspace/build artifacts. For a clean public repository, keep source specifications and meaningful source code, exclude IDE caches and build outputs, and document any course-specific runtime dependencies.
+**Kristina Radivojević** · [GitHub](https://github.com/radivojevickristina)
